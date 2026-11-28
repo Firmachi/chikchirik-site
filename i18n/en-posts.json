@@ -9,6 +9,7 @@
     "blogMetaDesc": "Useful articles for clients and creative professionals in Kazakhstan: how to write a brief, choose a creator and agree on the result.",
     "read": "Read",
     "minRead": "min read",
+    "byline": "Chingiz Akbaev, founder of ChikChirik",
     "copy": "Copy template",
     "copied": "Template copied",
     "example": "Example",
@@ -19,6 +20,159 @@
     "ctaText": "Download the app and paste your brief into the task — specialists with portfolios will send you responses."
   },
   "posts": [
+    {
+      "slug": "chto-zakazat-u-ai-kreatora",
+      "img": "assets/p-ai-creator.webp",
+      "date": "2026-11-23",
+      "readTime": 5,
+      "cats": [
+        "ai-creators",
+        "designers"
+      ],
+      "dateText": "23 November 2026",
+      "title": "What you can order from an AI creator: business tasks and how to write a brief",
+      "metaTitle": "What to order from an AI creator: tasks and brief | ChikChirik",
+      "metaDesc": "AI videos, product photos without a shoot, avatars and social media visuals: what to order from an AI creator, what to send, when AI won't fit and how to brief.",
+      "lead": "An AI creator makes videos, photos and visuals with neural networks and polishes the result by hand. They won't replace a shoot in every case, but they handle many tasks faster. Here's what you can order, what to send the creator and when a photographer or videographer is the better choice.",
+      "sections": [
+        {
+          "h": "In short",
+          "ps": [
+            "People turn to an AI creator when they need visuals without a film crew: a product photo in a new interior, a short ad, a character for reels, a series of covers. You describe the task and send source files; the creator picks the tools, makes several versions, selects the best ones and fixes the AI's mistakes.",
+            "That manual work is the difference from a free generator: a style matched to your brand, checked details and finished files in the right format."
+          ]
+        },
+        {
+          "h": "What people order from AI creators",
+          "table": {
+            "head": [
+              "Task",
+              "What to send",
+              "What you get"
+            ],
+            "cols": "minmax(0,0.9fr) minmax(0,1.1fr) minmax(0,1.1fr)",
+            "minWidth": 0,
+            "rows": [
+              [
+                "AI video for ads",
+                "An idea or script, references, logo",
+                "A short video in the right format: vertical for reels or horizontal for a website"
+              ],
+              [
+                "Product photos without a shoot",
+                "Clear photos of the product from different sides",
+                "The product in an interior or scene — for listings, website and social media"
+              ],
+              [
+                "AI avatar and talking character",
+                "Script, character description; photos and consent if it's a real person",
+                "A video where the character says your text"
+              ],
+              [
+                "Social media visuals",
+                "Topic, brand colors, style examples",
+                "A series of images, covers or illustrations in one style"
+              ],
+              [
+                "Concept and moodboard",
+                "A description of the planned shoot",
+                "Images that show the team the shot before filming"
+              ],
+              [
+                "Photo animation",
+                "The source photo and what should move",
+                "A short animation made from the image"
+              ],
+              [
+                "Enhancement and background removal",
+                "Source files in the best quality you have",
+                "Clean photos without clutter, in the right size"
+              ],
+              [
+                "Voice-over and video translation",
+                "The video, script and target languages",
+                "A version of the video in Kazakh, Russian or English"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Where AI saves time",
+          "items": [
+            "You need many visual options — for ad tests or a month-long content plan.",
+            "You have one product but need many interiors, seasons and backgrounds.",
+            "The scene is hard to shoot for real: another country, winter in summer, a fantasy world.",
+            "You need a concept to agree on the idea before a big shoot.",
+            "The video has to come out in several languages at once."
+          ]
+        },
+        {
+          "h": "When a real specialist is better",
+          "ps": [
+            "When real people, emotions and exact appearance matter — a wedding, an event, team portraits, a documentary. The same goes for products where buyers need to see the exact color and texture: AI can distort them slightly.",
+            "Often the best option is a combination: a photographer shoots the product and an AI creator places it in different scenes. Or a videographer films the base footage and the creator adds graphics and translates the video."
+          ]
+        },
+        {
+          "h": "How to brief an AI creator",
+          "numbered": true,
+          "items": [
+            "What you need and how much: number of images or seconds of video, formats.",
+            "Where you'll use it: social media, ads, a marketplace, a website, a presentation.",
+            "Style: 2–3 references, logo, brand colors and fonts.",
+            "Source files: product photos, texts, a voice or face — with consent from the people shown.",
+            "How many versions and revision rounds you expect.",
+            "Deadline and budget."
+          ]
+        },
+        {
+          "h": "Rights and consent",
+          "ps": [
+            "Ask which tools the creator uses and whether the result can be used in ads — terms differ between services. If a video uses someone's face or voice, you need that person's consent, preferably in writing. Don't ask to copy other people's characters, logos or recognizable people."
+          ]
+        },
+        {
+          "h": "What affects the price",
+          "ps": [
+            "The creator sets the price, and you state your budget in the task. The cost depends on the number of images or video length, scene complexity, the amount of manual work, the paid tools the creator uses, advertising rights and deadlines."
+          ]
+        },
+        {
+          "h": "How to order on ChikChirik",
+          "ps": [
+            "Describe the task in the app using the template above. AI creators work remotely, so responses will come from Almaty, Astana, Shymkent and other cities across Kazakhstan. Pick those with work in your format and start with a small test task."
+          ],
+          "links": [
+            {
+              "text": "AI creators on ChikChirik",
+              "href": "/ai-creators"
+            },
+            {
+              "text": "AI photoshoot: how to order one from an AI creator",
+              "href": "/blog/ii-fotosessiya"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How is an AI creator different from a designer?",
+          "a": "A designer makes logos, layouts and brand identity in graphic software. An AI creator generates photos, videos and characters with neural networks and refines them. For brand identity you need a designer; for quick scenes and videos without a shoot, an AI creator."
+        },
+        {
+          "q": "Can I order an AI video without a script?",
+          "a": "Yes: describe the idea and goal of the video, and the creator will suggest a script or storyboard. With a ready script and references, though, the result is more accurate and needs fewer revisions."
+        },
+        {
+          "q": "How many versions will an AI creator make?",
+          "a": "It depends on your agreement. State in the task how many versions and revision rounds you need — that makes responses easier to compare."
+        },
+        {
+          "q": "Can I work with an AI creator from another city?",
+          "a": "Yes. Source files and results are shared online, so you can choose a creator in any city in Kazakhstan."
+        }
+      ]
+    },
     {
       "slug": "tz-dlya-dizajnera",
       "img": "assets/p-designer.webp",
