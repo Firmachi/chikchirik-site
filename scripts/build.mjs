@@ -270,7 +270,7 @@ function pageHead(html, lang, route, data) {
       '@type': 'BreadcrumbList', '@id': url + '#breadcrumb',
       itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.item })),
     });
-    if (data.article) ld['@graph'].push({ '@type': 'BlogPosting', '@id': url + '#article', mainEntityOfPage: { '@id': url + '#webpage' }, headline: data.article.title, description: desc, image: data.article.image, datePublished: data.article.date, dateModified: data.article.date, inLanguage: lang.code, author: { '@type': 'Person', name: 'Chingiz Akbaev', jobTitle: 'Founder', worksFor: { '@id': 'https://chikchirik.kz/#org' } }, publisher: { '@id': 'https://chikchirik.kz/#org' } });
+    if (data.article) ld['@graph'].push({ '@type': 'BlogPosting', '@id': url + '#article', mainEntityOfPage: { '@id': url + '#webpage' }, headline: data.article.title, description: desc, image: data.article.image, datePublished: data.article.date, dateModified: data.article.date, inLanguage: lang.code, author: { '@type': 'Person', name: 'Chingiz Kazykhanov', jobTitle: 'Founder', worksFor: { '@id': 'https://chikchirik.kz/#org' } }, publisher: { '@id': 'https://chikchirik.kz/#org' } });
     return open + JSON.stringify(ld) + close;
   });
 }

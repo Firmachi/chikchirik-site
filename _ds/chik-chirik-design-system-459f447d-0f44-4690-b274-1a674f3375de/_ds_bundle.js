@@ -1953,7 +1953,7 @@ window.CC_DATA = {
     time: "12 авг"
   }, {
     id: 4,
-    name: "Чингиз Акбаев",
+    name: "Чингиз Казыханов",
     role: "product design",
     last: "Отправил ссылку на референсы",
     time: "10 авг"
