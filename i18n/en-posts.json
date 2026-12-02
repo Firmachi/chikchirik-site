@@ -21,6 +21,148 @@
   },
   "posts": [
     {
+      "slug": "kak-kreativshchiku-nahodit-zakazy",
+      "img": "assets/p-videographer.webp",
+      "date": "2026-12-02",
+      "dateText": "2 December 2026",
+      "readTime": 5,
+      "cats": [
+        "videographers",
+        "photographers",
+        "designers",
+        "smm"
+      ],
+      "title": "How creatives can find clients in Kazakhstan",
+      "metaTitle": "How creatives can find clients in Kazakhstan | ChikChirik",
+      "metaDesc": "Where videographers, photographers, designers and SMM pros find orders, how to build a portfolio and write a response that gets chosen: a practical guide.",
+      "lead": "Shoots, design and SMM orders rarely arrive on their own: clients pick the people they can see and trust. Here is where creatives can find clients in Kazakhstan, how to build a portfolio for clients, how to respond to orders and how to agree on terms so you can work without stress.",
+      "sections": [
+        {
+          "h": "In short",
+          "ps": [
+            "Use several channels at once: social media and referrals bring regular clients, order platforms bring new ones. Keep your portfolio short and focused on specific tasks, respond to orders quickly and to the point, and put agreements in writing. Location does not always matter: editing, design, motion and SMM can be done remotely for clients in any city of Kazakhstan."
+          ]
+        },
+        {
+          "h": "Where to find orders",
+          "table": {
+            "head": [
+              "Channel",
+              "How orders come in",
+              "What to watch for"
+            ],
+            "cols": "minmax(0,0.8fr) minmax(0,1.1fr) minmax(0,1.1fr)",
+            "minWidth": 0,
+            "rows": [
+              [
+                "Instagram, TikTok, Telegram channel",
+                "The client sees your work and messages you",
+                "Post regularly and keep a clear profile bio: what you do and how to contact you"
+              ],
+              [
+                "Referrals and regular clients",
+                "Past clients recommend you to people they know",
+                "Ask for a review after delivery and check in when the client may have a new task"
+              ],
+              [
+                "Classifieds",
+                "You post an ad and wait for calls",
+                "Lots of competitors and little information about you — put strong work samples right in the ad"
+              ],
+              [
+                "Freelance marketplaces",
+                "You respond to orders, often remote ones",
+                "Check the platform rules: commission, escrow, how you withdraw money"
+              ],
+              [
+                "Niche chats and communities",
+                "Orders are posted in group chats",
+                "Orders go fast and terms are often vague — clarify everything before you start"
+              ],
+              [
+                "ChikChirik",
+                "The client posts a task, you respond with your portfolio",
+                "Profile and responses are free; the client's phone number is shown for a fee, no commission on your fee"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "A portfolio that sells",
+          "ps": [
+            "A client spends a couple of minutes on your portfolio looking for one answer: can you do what they need? Help them answer it."
+          ],
+          "items": [
+            "Keep your 6–12 best pieces instead of the whole archive: weak samples pull the strong ones down.",
+            "Group work by task: reels for a café, product shoots, logos, account management.",
+            "Add one line to each piece: the task, what you did, the deadline.",
+            "Show videos as short clips: the first seconds should show your best.",
+            "If you lack experience, make 2–3 practice projects for real business tasks and label them honestly as practice work.",
+            "Publish client projects only with the client's consent if the work is under NDA or has not been released."
+          ]
+        },
+        {
+          "h": "How to write a response that gets chosen",
+          "ps": [
+            "One order can get many responses: according to ChikChirik data for October 2026, an active project gets 17 on average. A template \"Hi, I can do it\" gets lost among them."
+          ],
+          "items": [
+            "Start with the client's task: show you read the description and briefly say how you will approach it.",
+            "Attach 2–3 pieces similar to this exact order, not just your best work.",
+            "State your terms: what is included, deadlines, number of revisions.",
+            "Ask 1–2 questions you need to estimate the work: format, platform, deadline.",
+            "Respond quickly: that way the client sees you among the first."
+          ],
+          "numbered": true
+        },
+        {
+          "h": "How to agree on terms and not lose money",
+          "items": [
+            "Put the scope, deadlines, price, number of revisions and delivery format in writing.",
+            "Agree on a prepayment before you start, especially if you need to travel to a shoot or rent equipment.",
+            "Discuss rights: where the client will use the work and whether you can show it in your portfolio.",
+            "Send previews or watermarked files before full payment, if that is what you agreed.",
+            "Price your work based on scope and deadlines; market benchmarks are in our article on creative service prices."
+          ]
+        },
+        {
+          "h": "How to get orders on ChikChirik",
+          "ps": [
+            "Download the app, fill in your profile and add your portfolio — it is free. Clients post tasks with a description, deadlines and budget; you respond to the ones that fit and talk in the chat.",
+            "To get the client's phone number, there is a paid service called “Open number”: 500, 1,000 or 2,000 ₸ depending on the order budget. There is no commission on your fee; the client pays you directly. The number is shown right after payment, so the fee is not refunded — read the task carefully and clarify details in the chat first."
+          ],
+          "links": [
+            {
+              "text": "Videographers on ChikChirik",
+              "href": "/videographers"
+            },
+            {
+              "text": "How much creative services cost in 2026",
+              "href": "/blog/skolko-stoit-videograf-fotograf-smm"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where do I find my first orders without experience?",
+          "a": "Make 2–3 practice projects for real business tasks, set up your profile and respond to small orders. Ask friends and your first clients for reviews — they help you win the next orders."
+        },
+        {
+          "q": "How many pieces should my portfolio show?",
+          "a": "Usually 6–12 strong pieces grouped by task are enough. Fewer is better, as long as they match the type of orders you want."
+        },
+        {
+          "q": "Can I work with clients from other cities?",
+          "a": "Yes. Editing, design, motion, SMM and AI content are done remotely, so the client can be in any city of Kazakhstan. For shoots, clients usually look for someone local."
+        },
+        {
+          "q": "How much does it cost to get orders on ChikChirik?",
+          "a": "Your profile, portfolio and responses are free. The only paid service is “Open number” — the client's phone number for 500, 1,000 or 2,000 ₸ depending on the order budget. There is no commission on your fee."
+        }
+      ]
+    },
+    {
       "slug": "chto-zakazat-u-ai-kreatora",
       "img": "assets/p-ai-creator.webp",
       "date": "2026-11-23",
