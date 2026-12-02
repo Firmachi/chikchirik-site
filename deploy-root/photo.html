@@ -240,7 +240,7 @@
 
 <script>
 (function () {
-  var MID = 113654864, BOT = 'Chikchirik_bird_bot', GADS = 'AW-18442700792', GADS_STORE = 'AW-18442700792/npeOCNn-vbYdEPiPldpE';
+  var MID = 113654864, BOT = 'Chikchirik_bird_bot', GADS = 'AW-18442700792', GADS_STORE = 'AW-18442700792/npeOCNn-vbYdEPiPldpE', GADS_TG = 'AW-18442700792/cBakCIyw58MdEPiPldpE';
   var APPSTORE = 'https://apps.apple.com/app/apple-store/id6802269556';
   var PLAY = 'https://play.google.com/store/apps/details?id=com.chikchirik.chikchirikApp';
 
@@ -281,6 +281,7 @@
     a.href = tme;
     a.addEventListener('click', function (e) {
       goal('go_tg_click', { ref: ref, page: '/photo', block: a.getAttribute('data-src'), in_app: inApp, os: ios ? 'ios' : android ? 'android' : 'desktop' });
+      try { gtag('event', 'conversion', { send_to: GADS_TG }); } catch (x) {}
       if (!(ios || android)) return; // на компьютере — обычная ссылка t.me
       e.preventDefault();
       var left = false;
