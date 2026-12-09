@@ -70,8 +70,8 @@ const siteCss = ['fonts', 'colors', 'typography', 'spacing', 'radius', 'elevatio
 // Шрифты Bitter и Golos Text (OFL) — со своего домена, @font-face из assets/fonts/fonts.css
 const fontsCss = fs.readFileSync(path.join(ROOT, 'assets', 'fonts', 'fonts.css'), 'utf8');
 fs.writeFileSync(path.join(DIST, 'assets', 'site.css'), fontsCss + siteCss);
-// файлы подтверждения прав (Google Search Console, Яндекс Вебмастер)
-ROOT_FILES.push(...fs.readdirSync(path.join(ROOT, 'deploy-root')).filter((f) => /^(google[0-9a-f]+|yandex_[0-9a-f]+)\.html$/.test(f)));
+// файлы подтверждения прав (Google Search Console, Яндекс Вебмастер) и ключ IndexNow (<32 hex>.txt)
+ROOT_FILES.push(...fs.readdirSync(path.join(ROOT, 'deploy-root')).filter((f) => /^(google[0-9a-f]+|yandex_[0-9a-f]+)\.html$|^[0-9a-f]{32}\.txt$/.test(f)));
 for (const f of ROOT_FILES) {
   const p = path.join(ROOT, 'deploy-root', f);
   if (fs.existsSync(p)) fs.copyFileSync(p, path.join(DIST, f));
