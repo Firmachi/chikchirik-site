@@ -76,5 +76,12 @@
 ## Кто стоит за сервисом
 Основатель — Чингиз Казыханов. Приложение разработано и управляется ТОО «Firmachi» (Studio Firmachi, https://firmachi.kz/), БИН 260540032365, г. Алматы, ул. Желтоксан, 87.
 
+О ChikChirik писали:
+- Bluescreen — интервью с основателем: https://bluescreen.kz/chik-chirik-kak-rezhisser-reklamy-postroil-platformu-dlya-poiska-kreatorov-v-kazahstane/
+- Astana Hub — колонка основателя: https://astanahub.com/ru/blog/chikchirik-sozdaem-infrastrukturu-dlia-kreativnoi-industrii-kazakhstana
+- Bizmedia.kz — интервью: https://bizmedia.kz/2026-12-02-gde-iskat-klientov-fotografam-i-videografam-v-kazahstane-zapustili-novuyu-platformu/
+- Madeniet — статья: https://madeniet.com/posts/chikchirik-kak-kreativnym-spetsialistam-nakhodit-drug-druga-na-odnoi-platforme
+- Azattyq Rýhy — новость: https://rus.azattyq-ruhy.kz/news/120817-v-kazakhstane-poiavilsia-onlain-servis-dlia-poiska-kreativnykh-spetsialistov
+
 ## Контакты
 hi@firmachi.kz
