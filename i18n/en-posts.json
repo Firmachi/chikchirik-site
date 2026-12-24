@@ -21,6 +21,324 @@
   },
   "posts": [
     {
+      "slug": "videograf-i-fotograf-na-svadbu-i-toj",
+      "img": "assets/p-videographer.webp",
+      "date": "2026-12-24",
+      "dateText": "24 December 2026",
+      "readTime": 6,
+      "cats": [
+        "videographers",
+        "photographers",
+        "mobilographers"
+      ],
+      "title": "Wedding and toi videographer and photographer: how to choose",
+      "metaTitle": "Wedding videographer and photographer in Kazakhstan",
+      "metaDesc": "Who to book for a wedding or toi in Kazakhstan: a videographer, photographer or mobile creator. What affects the price, what to check and what to agree on.",
+      "lead": "You can't reshoot a wedding or a toi, so choosing who films it takes more care than an ordinary shoot. Here's who you need, what affects the price, what to look for in a portfolio and what to agree on before the day.",
+      "sections": [
+        {
+          "h": "In short",
+          "ps": [
+            "For a large celebration, people usually book a photographer and a videographer, and add a mobile content creator if they want social media videos right away. Look beyond highlight reels: ask for a whole film and a full photo series from one event. Before paying a deposit, write down the hours, the team, what you will receive and when."
+          ]
+        },
+        {
+          "h": "Who you need: photographer, videographer or mobile creator",
+          "table": {
+            "head": [
+              "Specialist",
+              "What you get",
+              "When to book"
+            ],
+            "cols": "minmax(0,1fr) minmax(0,1.2fr) minmax(0,1.2fr)",
+            "minWidth": 560,
+            "rows": [
+              [
+                "Photographer",
+                "A series of edited photos: portraits, guests, details, key moments",
+                "Almost always: photos are the easiest to revisit, print and send to family"
+              ],
+              [
+                "Videographer",
+                "A short clip, a long film or a full recording of the programme",
+                "When voices, toasts, the betashar ceremony, dancing and emotions matter"
+              ],
+              [
+                "Mobile content creator",
+                "Vertical reels and stories, often the same or next day",
+                "When you want to share videos on social media quickly"
+              ],
+              [
+                "Drone operator",
+                "Aerial shots of the venue, the motorcade and the guests",
+                "As an extra, if the event is outdoors and flights are allowed there"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "What affects the price",
+          "ps": [
+            "There is no single price list: two offers with the same name can include different amounts of work. Compare them on these points:"
+          ],
+          "items": [
+            "How many hours are covered and what an extra hour costs.",
+            "How many people film: one operator or a team with several cameras.",
+            "What you receive: only a clip, a film, a full recording, how many edited photos.",
+            "How many locations there are and whether travel is needed.",
+            "Whether you need a drone, extra lighting or sound recorded from the mixer.",
+            "How urgent the editing is and how many revisions are included.",
+            "The date: fewer specialists are free on popular days."
+          ],
+          "links": [
+            {
+              "text": "Videographer and photographer prices in Kazakhstan",
+              "href": "/blog/skolko-stoit-videograf-fotograf-smm"
+            }
+          ]
+        },
+        {
+          "h": "What to look for in a portfolio",
+          "items": [
+            "Ask for a whole film and a full photo series from one event: highlight reels show only the best seconds.",
+            "Check evening footage in a banquet hall: dim, coloured light quickly reveals the skill level.",
+            "Listen to the sound: are the toasts and the host easy to understand?",
+            "Look for similar events: a large toi and a small registration ceremony are filmed differently.",
+            "Ask who exactly will come: the author of these works or someone else from the team."
+          ]
+        },
+        {
+          "h": "What to discuss before the day",
+          "ps": [
+            "Send the programme and answers to these points, so the specialist can quote accurately and miss nothing:"
+          ],
+          "items": [
+            "Date, city, addresses, start and end time.",
+            "Moments that can't be missed: the bride's entrance, betashar, parents' toasts, first dance, cake.",
+            "A list of relatives you need photos with, and someone who will help gather them.",
+            "Contacts of the host and the venue manager, to agree on light, sound and camera positions.",
+            "Meals and breaks for the team if they work all day.",
+            "Whether the specialist may publish footage from your event."
+          ],
+          "numbered": true
+        },
+        {
+          "h": "What to put in writing",
+          "items": [
+            "Working hours and the price of an extra hour.",
+            "What is included: number of photos, film length, clip, reels, source files.",
+            "Delivery date and number of revisions.",
+            "Deposit, payment schedule and refund terms if you cancel or move the date.",
+            "Who will step in if the specialist falls ill.",
+            "How the files will be delivered and how long they will be stored."
+          ]
+        },
+        {
+          "h": "When to start looking",
+          "ps": [
+            "The earlier, the wider the choice, especially for a popular date or a summer event. Start as soon as the date and venue are confirmed. If time is short, put the date and city in your task: those who are free will respond."
+          ]
+        },
+        {
+          "h": "How to find a videographer and photographer on ChikChirik",
+          "ps": [
+            "Post a task for free: the date, city, programme, hours of filming and budget. Specialists reply with portfolios, and you compare their work and discuss details in the chat. It is easier to look for a photographer and a videographer in two separate tasks."
+          ],
+          "links": [
+            {
+              "text": "Videographers on ChikChirik",
+              "href": "/videographers"
+            },
+            {
+              "text": "Photographers on ChikChirik",
+              "href": "/photographers"
+            },
+            {
+              "text": "Mobile content creators on ChikChirik",
+              "href": "/mobilographers"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much does a videographer for a wedding or toi cost?",
+          "a": "It depends on the hours, the team, the number of cameras and what you receive. General market benchmarks are in our price article, and the specialist will quote an exact amount for your programme."
+        },
+        {
+          "q": "Do I need a mobile creator if I already have a videographer?",
+          "a": "Not necessarily. A mobile creator is useful if you want vertical videos right away: a videographer's film usually takes longer to edit."
+        },
+        {
+          "q": "Can one person shoot both photo and video?",
+          "a": "For a short ceremony or a small gathering, yes. At a large celebration one person can't capture a key moment in both photo and video."
+        },
+        {
+          "q": "Is a deposit required?",
+          "a": "Specialists usually ask for one to reserve the date. Don't pay the full amount at once, and write down the refund terms in advance."
+        }
+      ]
+    },
+    {
+      "slug": "portfolio-dlya-kreativshchika",
+      "img": "assets/p-designer.webp",
+      "date": "2026-12-24",
+      "dateText": "24 December 2026",
+      "readTime": 6,
+      "cats": [
+        "designers",
+        "motion-designers",
+        "video-editors"
+      ],
+      "title": "A portfolio for creatives: what to show and how to present it",
+      "metaTitle": "Creative portfolio: what to show and how to present it",
+      "metaDesc": "How videographers, photographers, designers, editors and SMM specialists can build a portfolio: which works to choose, what to write and how to start.",
+      "lead": "Your portfolio decides whether a client writes to you or opens the next profile. Here's which works to keep, how to describe them, what matters in your profession and where to start if you haven't had any orders yet.",
+      "sections": [
+        {
+          "h": "In short",
+          "ps": [
+            "Keep 6–12 strong works that match the orders you want to get. Add one or two lines to each: the task, your role, the result. Put the best first and check that everything opens on a phone."
+          ]
+        },
+        {
+          "h": "How to choose your works",
+          "items": [
+            "Decide which orders you want and show exactly those: a portfolio of weddings rarely brings product shoots.",
+            "Remove anything you have to make excuses for: you are also judged by your weakest work.",
+            "Don't put five similar works in a row: keep one and give the space to other tasks.",
+            "Start with your two or three best: not everyone scrolls further.",
+            "Replace old works with new ones every few months."
+          ],
+          "numbered": true
+        },
+        {
+          "h": "What to show in your profession",
+          "table": {
+            "head": [
+              "Profession",
+              "What to show",
+              "What to add"
+            ],
+            "cols": "minmax(0,1fr) minmax(0,1.2fr) minmax(0,1.2fr)",
+            "minWidth": 560,
+            "rows": [
+              [
+                "Videographer, mobile creator",
+                "Finished videos in different genres and a short showreel",
+                "What you did yourself: filming, lighting, editing, script"
+              ],
+              [
+                "Photographer",
+                "Series of 5–10 shots from one shoot, not random pictures",
+                "Genre, shooting conditions, whether the retouching is yours"
+              ],
+              [
+                "Video editor",
+                "Videos with different pacing, a before-and-after fragment",
+                "What you did: cutting, colour, sound, titles"
+              ],
+              [
+                "Graphic designer",
+                "A logo, packaging or banner in real use",
+                "The client's task and why you chose this solution"
+              ],
+              [
+                "Motion designer",
+                "Short videos and a few storyboard frames",
+                "Software and what you drew yourself"
+              ],
+              [
+                "SMM specialist",
+                "Sample posts, a content plan, statistics screenshots with the client's consent",
+                "How long you worked and what exactly changed"
+              ],
+              [
+                "AI creator",
+                "Finished images and videos for business tasks",
+                "What was generated and what was refined by hand"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "How to describe a work",
+          "ps": [
+            "Without a caption, the client sees a picture but not your contribution. Three short answers are enough: what the task was, what you did, what came out of it.",
+            "Example: “Reels for a coffee shop. Wrote the script, filmed on a phone and edited. Six videos in one shooting day.” Don't take credit for the team's work and don't invent numbers: one question is enough to check them."
+          ]
+        },
+        {
+          "h": "If you haven't had any orders yet",
+          "items": [
+            "Make two or three practice projects for real tasks: a café menu, a product video, posts for a salon.",
+            "Label them as practice: honesty earns more trust than an invented client.",
+            "Offer a small job to a business you know and ask for a review and permission to show the result.",
+            "Show the process: sketches, a storyboard, shots before editing."
+          ]
+        },
+        {
+          "h": "Common mistakes",
+          "items": [
+            "A link to a drive with closed access or a folder with hundreds of files.",
+            "A long intro at the start of a video instead of the best shot.",
+            "Other people's work or templates without an explanation.",
+            "Projects under NDA or photos of people who didn't agree to publication.",
+            "No city, contacts or list of services."
+          ]
+        },
+        {
+          "h": "Checklist before you send it",
+          "items": [
+            "The first work is the strongest and resembles the order.",
+            "Every work has a caption with your role.",
+            "Everything opens on a phone without an access request.",
+            "It is clear what you do, which city you are in and whether you work remotely.",
+            "Someone else looked at the portfolio and immediately understood what you do."
+          ],
+          "numbered": true
+        },
+        {
+          "h": "How to use your portfolio on ChikChirik",
+          "ps": [
+            "Add your works to your profile: it is free. When you respond to a task, attach two or three similar works and briefly explain why they fit. We cover finding orders and writing responses in a separate article."
+          ],
+          "links": [
+            {
+              "text": "How creatives can find clients",
+              "href": "/blog/kak-kreativshchiku-nahodit-zakazy"
+            },
+            {
+              "text": "Designers on ChikChirik",
+              "href": "/designers"
+            },
+            {
+              "text": "Videographers on ChikChirik",
+              "href": "/videographers"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How many works should a portfolio have?",
+          "a": "Usually 6–12 is enough. If you only have three strong works so far, show three."
+        },
+        {
+          "q": "Can I show practice projects?",
+          "a": "Yes, if you honestly label them as practice. Projects made for real business tasks work best."
+        },
+        {
+          "q": "Do I need my own website?",
+          "a": "Not at the start. A profile on a platform or a social media account is enough if the works open easily on a phone."
+        },
+        {
+          "q": "Can I show work made for a client?",
+          "a": "It is better to get consent first, especially if the project isn't out yet, is under NDA or shows people. Agree on this before you start."
+        }
+      ]
+    },
+    {
       "slug": "kak-kreativshchiku-nahodit-zakazy",
       "img": "assets/p-videographer.webp",
       "date": "2026-12-02",
