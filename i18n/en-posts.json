@@ -2068,7 +2068,7 @@
       "slug": "gde-najti-videografa-dizajnera-smm",
       "img": "assets/p-designer.webp",
       "date": "2026-10-21",
-      "dateText": "October 21, 2026",
+      "dateText": "October 21, 2026, updated December 25",
       "readTime": 7,
       "cats": [
         "videographers",
@@ -2076,15 +2076,15 @@
         "smm",
         "photographers"
       ],
-      "title": "Where to hire a videographer, designer or SMM in Kazakhstan: 6 platforms",
+      "title": "Where to hire a videographer, designer or SMM in Kazakhstan: 7 platforms",
       "metaTitle": "Freelance in Kazakhstan: where to find creatives",
-      "metaDesc": "We compared Kaspi Obyavleniya, OLX, Naimi, Profi.kz, hh.kz and ChikChirik: how you find a creator, portfolios, reviews and payment through the service.",
-      "lead": "In Kazakhstan people look for videographers, designers and SMM specialists on classifieds, service marketplaces and freelance exchanges. We compared six platforms: how you find a creator, whether there are portfolios and reviews, who pays and for what. To be upfront: ChikChirik is our product, so we also point out where other platforms are stronger.",
+      "metaDesc": "We compared ChikChirik, Kaspi Obyavleniya, OLX, Naimi, Profi.kz, Pixi and hh.kz: how to find a creator, who has portfolios, reviews and safe payment.",
+      "lead": "In Kazakhstan people look for videographers, designers and SMM specialists on classifieds, service marketplaces, catalogs and freelance exchanges. We compared seven platforms: how you find a creator, whether there are portfolios and reviews, who pays and for what. To be upfront: ChikChirik is our product, so we also point out where other platforms are stronger.",
       "sections": [
         {
           "h": "The short answer",
           "ps": [
-            "For a one-off shoot needed tomorrow, Kaspi Obyavleniya and OLX are fastest: hundreds of listings, but you search and call creators yourself. If vetting and payment through the service matter — Naimi. For design and SMM with a focus on reviews — Profi.kz. If you want to describe your task once and compare portfolios of creatives who respond — ChikChirik. For full-time hiring — hh.kz."
+            "For a one-off shoot needed tomorrow, Kaspi Obyavleniya and OLX are fastest: the choice is wide, but you search and call creators yourself. If you need a safe deal — Naimi. For design and SMM, when you want offers with a price — Profi.kz. You can pick a photographer or mobile videographer in Almaty from the Pixi catalog. If you want to describe your task once and compare portfolios of creatives from any city — ChikChirik. For full-time hiring — hh.kz."
           ]
         },
         {
@@ -2097,10 +2097,11 @@
               "OLX.kz",
               "Naimi.kz",
               "Profi.kz",
+              "Pixi.kz",
               "hh.kz"
             ],
-            "cols": "150px repeat(6,minmax(0,1fr))",
-            "minWidth": 960,
+            "cols": "150px repeat(7,minmax(0,1fr))",
+            "minWidth": 1100,
             "rows": [
               [
                 "What it is",
@@ -2109,6 +2110,7 @@
                 "Classifieds",
                 "Service marketplace",
                 "Service marketplace",
+                "Catalog",
                 "Jobs and CVs"
               ],
               [
@@ -2118,6 +2120,7 @@
                 "Search and call yourself",
                 "Leave a request — specialists quote a price",
                 "Leave a request — specialists respond",
+                "Choose in the catalog and contact directly",
                 "Post a vacancy or search CVs"
               ],
               [
@@ -2127,6 +2130,7 @@
                 "No, all services",
                 "No, all services",
                 "No, all services",
+                "Yes",
                 "No, all professions"
               ],
               [
@@ -2136,6 +2140,7 @@
                 "Photos in the listing",
                 "Not stated",
                 "On the profile",
+                "On the profile",
                 "CV"
               ],
               [
@@ -2144,7 +2149,8 @@
                 "No",
                 "No",
                 "Yes",
-                "Yes, 4.81 rating in Almaty",
+                "Yes, left after the work is done",
+                "Yes",
                 "No"
               ],
               [
@@ -2153,7 +2159,8 @@
                 "Not stated",
                 "Not stated",
                 "Test, interview, documents",
-                "Passport check",
+                "Asked to confirm passport, experience, education",
+                "Manual selection",
                 "Not stated"
               ],
               [
@@ -2161,7 +2168,8 @@
                 "Directly to the creator",
                 "Directly, Kaspi Pay possible",
                 "Directly",
-                "In the app",
+                "“Safe deal” available",
+                "Directly to the specialist",
                 "Not stated",
                 "Employment contract"
               ],
@@ -2170,17 +2178,19 @@
                 "Free",
                 "Free",
                 "Free",
-                "Not stated",
+                "Posting a request is free",
                 "Free",
+                "Not stated",
                 "Not stated"
               ],
               [
                 "Mobile videographers, motion, AI creators",
-                "Separate categories",
+                "Separate categories, including UGC",
                 "Keyword search",
                 "Keyword search",
                 "Not stated",
                 "Motion design available",
+                "Mobile videographers and AI creators",
                 "Keyword search"
               ],
               [
@@ -2190,12 +2200,13 @@
                 "iOS, Android",
                 "iOS, Android",
                 "iOS, Android",
+                "Website",
                 "iOS, Android"
               ]
             ]
           },
           "notes": [
-            "Data as of October 21, 2026, from the platforms' public pages in Almaty. “Not stated” means the information is not publicly available. Terms change — check on the platform's website."
+            "Kaspi Obyavleniya, Naimi, Profi.kz, Pixi and Freelance.kz were checked on December 25, 2026, from their public pages. OLX and hh.kz data is as of October 21, 2026. “Not stated” means the information is not publicly available. Terms change — check on the platform's website."
           ]
         },
         {
@@ -2207,8 +2218,8 @@
         {
           "h": "Kaspi Obyavleniya",
           "ps": [
-            "The biggest choice: the search for “videographer” alone returns 335 listings across Kazakhstan, and the photo and video section for the Almaty region has more than a thousand. Posting listings is free, and there is no paid promotion in the Services section.",
-            "Downsides: you search and call creators yourself, there are no reviews, and starting prices vary widely — from ₸5,000 to ₸450,000. Good for a one-off shoot when you need it fast and cheap."
+            "The biggest choice: the photo and video section has 3,478 listings across Kazakhstan as of December 25, 2026. They include videographers, photographers, mobile videographers, drone operators and even AI video.",
+            "Downsides: you search and call creators yourself, there are no reviews, and prices vary widely: offers from ₸9,000 to ₸450,000 sit side by side. Good for a one-off shoot when you need it fast and cheap."
           ]
         },
         {
@@ -2220,21 +2231,29 @@
         {
           "h": "Naimi.kz",
           "ps": [
-            "A service marketplace: you leave a request, specialists quote a price themselves, and payment goes through the app. Specialists pass four checks: registration, a test, an interview and document verification.",
-            "The downside for creative tasks: they are only part of a large catalog — videographers, for example, sit under “IT and freelance”. Good if vetting and payment through the service matter to you."
+            "A service marketplace: you post a request for free and specialists respond, or you call those listed in the catalog yourself. There is a “Safe deal” option for larger orders, and profiles show reviews. The service takes no commission on orders: specialists pay for access to requests.",
+            "The downside for creative tasks: the service is more about repairs, cleaning and household help, and there is no filming or design among its popular categories. Good if a safe deal matters most to you."
           ]
         },
         {
           "h": "Profi.kz",
           "ps": [
-            "The Kazakhstan version of Profi.ru. Its freelance section in Almaty lists 2,636 specialists with an average rating of 4.81 from 254 reviews, passport checks, and it is free for clients. Its strengths are reviews and clear starting prices: SMM from ₸26,000, motion design from ₸2,490.",
-            "The downside: the focus is on IT, copywriting and marketing; video and photo are in other sections. Good for design, SMM and copy when reviews matter."
+            "The Kazakhstan version of Profi.ru. You describe a task for free, specialists send offers with a price, and you pay them directly. As of December 25, 2026, Astana has 527 designers and 149 SMM specialists. Starting prices: designer ₸4,000, motion design ₸3,710, SMM ₸9,250 per service.",
+            "The downside: there are many reviews overall, but the Astana designers page had only one in the past year, so check the profile of the specific person. Good for design, SMM and copywriting."
+          ]
+        },
+        {
+          "h": "Pixi.kz",
+          "ps": [
+            "A catalog of photographers, videographers, mobile videographers, AI creators, retouchers, stylists and photo studios in Almaty. Profiles are selected manually, and you see the portfolio and price right away. The mobile videographer section has 8 people as of December 25, 2026, from ₸15,000 to ₸35,000 per hour.",
+            "Downsides: Almaty only, a small choice in some categories, and you have to message each person yourself. Good if you need a photographer or mobile videographer in Almaty and want to see the price at once."
           ]
         },
         {
           "h": "Freelance exchanges",
           "ps": [
-            "Kwork, Freelancehunt, allfreelance.kz and similar exchanges are handy for remote tasks: design, editing, motion. Downsides: most are not Kazakh, there are few creators for shoots in Almaty and Astana, and safe-deal payments usually carry a commission. Good if location doesn't matter."
+            "Freelance.kz is a remote work exchange for Kazakhstan: posting an order is free, managers review freelancer profiles, and the client receives a shortlist of relevant responses. It covers graphic design, motion and SMM. Among international exchanges, Kwork is popular: it offers ready-made services at a fixed price with a money-back guarantee.",
+            "The downside: these exchanges are built for remote work, so they are not convenient for finding someone to film on site. Good if location doesn't matter."
           ]
         },
         {
@@ -2246,8 +2265,8 @@
         {
           "h": "ChikChirik",
           "ps": [
-            "An app for creative tasks only: videographers, mobile videographers, video editors, photographers, designers, motion designers, SMM, AI creators and drone operators. You post a task, creators with portfolios respond, and you discuss details in chat. App data as of October 2026: 2,149 specialists, 636 published projects, 17 responses per active project on average. Free for clients.",
-            "It has weak spots too: payment goes directly to the creator, there is no safe deal; the service is young, so there are fewer reviews than on Profi.kz for now. Good for shoots and business content in Almaty and Astana when you want to compare several creators by their work."
+            "An app for creative tasks only: videographers, mobile videographers, video editors, photographers, designers, motion designers, SMM, AI creators, UGC creators and drone operators across Kazakhstan. You post a task, creators with portfolios respond, and you discuss details in chat. App data as of October 2026: 2,149 specialists, 636 published projects, 17 responses per active project on average. Free for clients; creators pay only to open a phone number, with no commission on their fee.",
+            "It has weak spots too: payment goes directly to the creator, there is no safe deal; the service is young, so there are still few reviews. Good for shoots, design and content when you want to compare several creators by their work."
           ]
         },
         {
@@ -2267,14 +2286,19 @@
                 "The most creators, quick to agree"
               ],
               [
-                "Need vetting and payment through the service",
+                "Need a safe deal",
                 "Naimi.kz",
-                "Document checks and in-app payment"
+                "“Safe deal” for larger orders"
               ],
               [
-                "Design or SMM, reviews matter",
+                "Design or SMM, want offers with a price",
                 "Profi.kz",
-                "Lots of reviews and creator ratings"
+                "Specialists send their price, there are reviews"
+              ],
+              [
+                "Photographer or mobile videographer in Almaty, price upfront",
+                "Pixi.kz",
+                "Manually selected catalog with prices on profiles"
               ],
               [
                 "Reels, product shoot, editing — want to compare portfolios",
@@ -2318,11 +2342,11 @@
       "faq": [
         {
           "q": "Where can I find a videographer in Almaty?",
-          "a": "For a one-off shoot — on Kaspi Obyavleniya and OLX, with hundreds of listings. If you want to compare portfolios and get responses to your task — on ChikChirik, Profi.kz or Naimi.kz."
+          "a": "For a one-off shoot — on Kaspi Obyavleniya and OLX, which have many listings. The Pixi catalog shows profiles of Almaty videographers. If you want responses with portfolios to your own task, post it on ChikChirik."
         },
         {
           "q": "Is there a freelance exchange for designers in Kazakhstan?",
-          "a": "Yes: Profi.kz, allfreelance.kz and international exchanges such as Kwork and Freelancehunt. For creative tasks in Almaty and Astana there is the ChikChirik app, which has creative specialists only."
+          "a": "Yes: Freelance.kz and Profi.kz, and Kwork among international ones. For creative tasks across Kazakhstan there is the ChikChirik app, which has creative specialists only."
         },
         {
           "q": "How is ChikChirik different from Kaspi Obyavleniya?",
@@ -2330,13 +2354,14 @@
         },
         {
           "q": "Is it safe to pay a creator directly?",
-          "a": "Yes, if you put agreements in writing, check similar work and don't pay in full before work starts. Payment through the service is offered by Naimi.kz, for example."
+          "a": "Yes, if you put agreements in writing, check similar work and don't pay in full before work starts. A “Safe deal” is offered by Naimi.kz, for example."
         },
         {
           "q": "How much does it cost to find a creator?",
-          "a": "On Kaspi Obyavleniya, OLX, Profi.kz and ChikChirik the client pays the platform nothing. The price of the work itself depends on the task — see our article on creative service prices."
+          "a": "Posting a task on ChikChirik, Naimi.kz, Profi.kz and Freelance.kz is free, and so is searching listings on Kaspi and OLX. The price of the work itself depends on the task — see our article on creative service prices."
         }
-      ]
+      ],
+      "updated": "2026-12-25"
     },
     {
       "slug": "tz-dlya-videografa",
@@ -2428,7 +2453,7 @@
               "href": "/blog/skolko-stoit-videograf-fotograf-smm"
             },
             {
-              "text": "Where to hire a videographer: 6 platforms",
+              "text": "Where to hire a videographer: 7 platforms",
               "href": "/blog/gde-najti-videografa-dizajnera-smm"
             }
           ]
