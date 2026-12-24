@@ -272,7 +272,7 @@ function pageHead(html, lang, route, data) {
       '@type': 'BreadcrumbList', '@id': url + '#breadcrumb',
       itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.item })),
     });
-    if (data.article) ld['@graph'].push({ '@type': 'BlogPosting', '@id': url + '#article', mainEntityOfPage: { '@id': url + '#webpage' }, headline: data.article.title, description: desc, image: data.article.image, datePublished: data.article.date, dateModified: data.article.date, inLanguage: lang.code, author: { '@type': 'Person', name: 'Chingiz Kazykhanov', jobTitle: 'Founder', worksFor: { '@id': 'https://chikchirik.kz/#org' } }, publisher: { '@id': 'https://chikchirik.kz/#org' } });
+    if (data.article) ld['@graph'].push({ '@type': 'BlogPosting', '@id': url + '#article', mainEntityOfPage: { '@id': url + '#webpage' }, headline: data.article.title, description: desc, image: data.article.image, datePublished: data.article.date, dateModified: data.article.updated || data.article.date, inLanguage: lang.code, author: { '@type': 'Person', name: 'Chingiz Kazykhanov', jobTitle: 'Founder', worksFor: { '@id': 'https://chikchirik.kz/#org' } }, publisher: { '@id': 'https://chikchirik.kz/#org' } });
     return open + JSON.stringify(ld) + close;
   });
 }
@@ -307,7 +307,7 @@ for (const lang of LANGS) {
       const p = posts.posts.find((x) => x.slug === route.slug);
       const ogName = `${lang.code}-blog-${p.slug}.jpg`;
       data = { title: p.metaTitle, desc: p.metaDesc, name: p.title, faq: p.faq, homeName: posts.ui.home, parent: { name: posts.ui.blog, item: blogUrl },
-        article: { title: p.title, date: p.date, image: fs.existsSync(path.join(ROOT, 'assets', 'og', ogName)) ? `${SITE}/assets/og/${ogName}` : `${SITE}/og.jpg` } };
+        article: { title: p.title, date: p.date, updated: p.updated, image: fs.existsSync(path.join(ROOT, 'assets', 'og', ogName)) ? `${SITE}/assets/og/${ogName}` : `${SITE}/og.jpg` } };
       if (p.metaTitle.length > 65 || p.metaDesc.length > 165) console.warn(`⚠️  Длинные title/description: ${lang.code}/${route.id} (${p.metaTitle.length}/${p.metaDesc.length})`);
     }
     const url = urlOf(lang, route.id);

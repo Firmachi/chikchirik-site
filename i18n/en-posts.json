@@ -767,7 +767,7 @@
       "slug": "kto-takoj-ugc-kreator",
       "img": "assets/p-blogger.webp",
       "date": "2026-11-09",
-      "readTime": 5,
+      "readTime": 7,
       "cats": [
         "ugc-creators",
         "mobilographers"
@@ -782,6 +782,13 @@
           "h": "In short",
           "ps": [
             "UGC (user-generated content) is content 'from a user'. A UGC creator makes it to order: showing a product or service first-person, as if sharing their experience. Unlike a blogger, they don't post the video themselves — they hand the files to the brand, which uses them in ads, on marketplaces or on its own social media."
+          ]
+        },
+        {
+          "h": "What UGC is and who creates it",
+          "ps": [
+            "Originally, UGC is everything people post about a brand on their own: reviews, photos of a purchase, unboxing videos. Ordinary customers create it, and the brand doesn't pay for it.",
+            "When there are too few of these videos, or a specific product has to be shown, the brand orders them from a UGC creator. The format is the same — first-person, without studio polish — but there is a brief, a deadline and an agreement on rights."
           ]
         },
         {
@@ -817,6 +824,24 @@
               ]
             ]
           }
+        },
+        {
+          "h": "Who is a UGC blogger",
+          "ps": [
+            "This is usually another name for a UGC creator. The word 'blogger' is confusing: you don't need to run a blog or gain followers for this work. Some bloggers do both: they film videos for brands and separately sell ads on their own account. In that case, say in the task what you need: only the files, or a post as well."
+          ]
+        },
+        {
+          "h": "What a UGC creator does, step by step",
+          "items": [
+            "Studies the product and the brief and clarifies the details.",
+            "Suggests an idea or a short script for the brand to approve.",
+            "Receives the product or access to the service and tries it.",
+            "Films on a phone: shows the product in use and speaks on camera or in voice-over.",
+            "Edits, adds subtitles and makes the agreed changes.",
+            "Hands the finished files to the brand."
+          ],
+          "numbered": true
         },
         {
           "h": "Which videos brands order",
@@ -880,6 +905,18 @@
               "href": "/ugc-creators"
             }
           ]
+        },
+        {
+          "h": "How to become a UGC creator",
+          "ps": [
+            "You don't need followers, you need examples. Film three to five videos with things you already have at home: an unboxing, a review, a how-to. Watch the light and sound, and speak in your own words. Then put the videos into a portfolio and respond to brand tasks."
+          ],
+          "links": [
+            {
+              "text": "How creatives find clients",
+              "href": "/blog/kak-kreativshchiku-nahodit-zakazy"
+            }
+          ]
         }
       ],
       "faq": [
@@ -898,8 +935,17 @@
         {
           "q": "Can UGC videos be used in ads?",
           "a": "Yes, if it's in the agreement: where, for how long and in what form the brand uses the videos."
+        },
+        {
+          "q": "What does UGC stand for?",
+          "a": "UGC stands for user-generated content. A UGC creator is someone who makes content in that style to order for a brand."
+        },
+        {
+          "q": "Is an ordered UGC video a genuine review?",
+          "a": "No, it is paid content in the format of a review. Let the creator try the product, and don't ask them to promise what it can't do or to present an ad as an independent opinion."
         }
-      ]
+      ],
+      "updated": "2026-12-24"
     },
     {
       "slug": "kak-zakazat-moushn-rolik",
