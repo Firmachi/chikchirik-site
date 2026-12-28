@@ -94,9 +94,11 @@ const block = (html, start, end) => {
 };
 const DOCS_START = 'const DOCS = [', DOCS_END = '\n];';
 const CATS_START = '/*CATS*/', CATS_END = '/*END CATS*/';
+const CITIES_START = '/*CITIES*/', CITIES_END = '/*END CITIES*/';
 const POSTS_START = '/*POSTS*/', POSTS_END = '/*END POSTS*/';
 const ruDocs = (() => { const [a, b] = block(src, DOCS_START, DOCS_END); return Function(`return ${src.slice(a + DOCS_START.length - 1, b - 1)}`)(); })();
 const ruCats = (() => { const [a, b] = block(src, CATS_START, CATS_END); return JSON.parse(src.slice(a + CATS_START.length, b - CATS_END.length)); })();
+const ruCities = (() => { const [a, b] = block(src, CITIES_START, CITIES_END); return JSON.parse(src.slice(a + CITIES_START.length, b - CITIES_END.length)); })();
 const ruPosts = (() => { const [a, b] = block(src, POSTS_START, POSTS_END); return JSON.parse(src.slice(a + POSTS_START.length, b - POSTS_END.length)); })();
 const meta = readJson('meta.json');
 
@@ -104,12 +106,14 @@ const ROUTES = [
   { id: '', type: 'home' },
   ...ruDocs.map((d) => ({ id: d.id, type: 'doc' })),
   ...ruCats.cats.map((c) => ({ id: c.id, type: 'cat' })),
+  ...ruCities.pages.map((c) => ({ id: c.id, type: 'city' })), // городские страницы — только на русском
   { id: 'blog', type: 'blog' },
   ...ruPosts.posts.map((p) => ({ id: `blog/${p.slug}`, type: 'post', slug: p.slug })),
 ];
 const urlOf = (lang, id) => `/${lang.dir ? lang.dir + '/' : ''}${id}`;
+const exists = (lang, route) => route.type !== 'city' || lang.code === 'ru';
 // Документы на английском не переведены (текст на русском) — такие страницы не индексируем
-const indexable = (lang, route) => !(route.type === 'doc' && lang.code === 'en');
+const indexable = (lang, route) => !(route.type === 'doc' && lang.code === 'en') && exists(lang, route);
 
 // --- 2. Перевод ---
 function translate(html, lang) {
@@ -125,6 +129,9 @@ function translate(html, lang) {
   delete cats._comment;
   let [a, b] = block(html, CATS_START, CATS_END);
   html = html.slice(0, a) + CATS_START + JSON.stringify(cats) + CATS_END + html.slice(b);
+  // Городские страницы есть только на русском
+  [a, b] = block(html, CITIES_START, CITIES_END);
+  html = html.slice(0, a) + CITIES_START + '{"ui":{},"pages":[]}' + CITIES_END + html.slice(b);
   // Блог — целиком из i18n/<код>-posts.json
   const posts = readJson(lang.posts);
   delete posts._comment;
@@ -168,6 +175,12 @@ function trimData(html, route) {
     cats.cats = cats.cats.map((c) => ({ id: c.id, name: c.name, img: c.img, tips: [], faq: [], related: [] }));
     html = html.slice(0, a) + CATS_START + JSON.stringify(cats) + CATS_END + html.slice(b);
   }
+  // Города: на городской странице — её данные, на странице профессии — только ссылки, на остальных ничего
+  [a, b] = block(html, CITIES_START, CITIES_END);
+  const cities = JSON.parse(html.slice(a + CITIES_START.length, b - CITIES_END.length));
+  cities.pages = route.type === 'city' ? cities.pages.filter((c) => c.id === route.id)
+    : route.type === 'cat' ? cities.pages.filter((c) => c.cat === route.id).map((c) => ({ id: c.id, cat: c.cat, h1: c.h1 })) : [];
+  html = html.slice(0, a) + CITIES_START + JSON.stringify(cities) + CITIES_END + html.slice(b);
   [a, b] = block(html, POSTS_START, POSTS_END);
   const posts = JSON.parse(html.slice(a + POSTS_START.length, b - POSTS_END.length));
   posts.posts = posts.posts.map((p) => (route.type === 'post' && p.slug === route.slug ? p : { ...p, sections: [], faq: [] }));
@@ -248,7 +261,7 @@ function pageHead(html, lang, route, data) {
   const { title, desc, name, faq } = data;
   // Своё превью для страниц категорий (assets/og/<язык>-<id>.jpg)
   const ogName = `${lang.code}-${route.id.replace('/', '-')}.jpg`;
-  if (['cat', 'post'].includes(route.type) && fs.existsSync(path.join(ROOT, 'assets', 'og', ogName))) {
+  if (['cat', 'city', 'post'].includes(route.type) && fs.existsSync(path.join(ROOT, 'assets', 'og', ogName))) {
     const og = `${SITE}/assets/og/${ogName}`;
     html = html.replace(/<meta property="og:image" content="[^"]*">/, `<meta property="og:image" content="${og}">`)
       .replace(/<meta name="twitter:image" content="[^"]*">/, `<meta name="twitter:image" content="${og}">`);
@@ -292,7 +305,7 @@ for (const lang of LANGS) {
   const cats = lang.cats ? readJson(lang.cats) : ruCats;
   const posts = lang.posts ? readJson(lang.posts) : ruPosts;
   const blogUrl = SITE + urlOf(lang, 'blog');
-  for (const route of ROUTES) {
+  for (const route of ROUTES.filter((r) => exists(lang, r))) {
     let data = {};
     if (route.type === 'doc') {
       const m = meta[lang.code][route.id];
@@ -301,6 +314,11 @@ for (const lang of LANGS) {
       const c = cats.cats.find((x) => x.id === route.id);
       data = { title: c.metaTitle, desc: c.metaDesc, name: c.name, faq: c.faq, homeName: cats.ui.home };
       if (c.metaTitle.length > 65 || c.metaDesc.length > 165) console.warn(`⚠️  Длинные title/description: ${lang.code}/${route.id} (${c.metaTitle.length}/${c.metaDesc.length})`);
+    } else if (route.type === 'city') {
+      const c = ruCities.pages.find((x) => x.id === route.id);
+      const parent = cats.cats.find((x) => x.id === c.cat);
+      data = { title: c.metaTitle, desc: c.metaDesc, name: c.name, faq: c.faq, homeName: cats.ui.home, parent: { name: parent.name, item: SITE + urlOf(lang, parent.id) } };
+      if (c.metaTitle.length > 65 || c.metaDesc.length > 165) console.warn(`⚠️  Длинные title/description: ${route.id} (${c.metaTitle.length}/${c.metaDesc.length})`);
     } else if (route.type === 'blog') {
       data = { title: posts.ui.blogMetaTitle, desc: posts.ui.blogMetaDesc, name: posts.ui.blog, homeName: posts.ui.home };
     } else if (route.type === 'post') {
@@ -322,7 +340,7 @@ console.log(`Страниц: ${PAGES.length}`);
 
 // Проверка: все адреса документов и категорий есть в rewrites vercel.json
 const vercel = fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8');
-const notRouted = ROUTES.filter((r) => r.id && !r.id.startsWith('blog') && !vercel.includes(r.id)).map((r) => r.id);
+const notRouted = ROUTES.filter((r) => r.id && !r.id.startsWith('blog') && !r.id.split('/').every((part) => vercel.includes(part))).map((r) => r.id);
 if (!vercel.includes('/blog/:slug')) notRouted.push('blog');
 if (notRouted.length) console.warn(`⚠️  Добавьте в rewrites vercel.json: ${notRouted.join(', ')}`);
 

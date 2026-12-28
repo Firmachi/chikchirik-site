@@ -350,9 +350,10 @@
   <main data-screen-label="Category" style="padding:clamp(32px,5vw,64px) 16px 0;">
     <section data-screen-label="Category hero" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,56px);align-items:center;">
       <div style="display:flex;flex-direction:column;gap:20px;">
-        <div style="display:flex;gap:8px;flex-wrap:wrap;font-size:15px;color:var(--ink-600);"><a href="{{ homeUrl }}" style="color:var(--ink-600);" style-hover="color:var(--ink-1000);">{{ catUi.home }}</a><span>/</span><span style="color:var(--ink-800);">{{ cat.name }}</span></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;font-size:15px;color:var(--ink-600);"><a href="{{ homeUrl }}" style="color:var(--ink-600);" style-hover="color:var(--ink-1000);">{{ catUi.home }}</a><span>/</span><sc-if value="{{ isCity }}" hint-placeholder-val="{{ false }}"><a href="{{ parentHref }}" style="color:var(--ink-600);" style-hover="color:var(--ink-1000);">{{ parentName }}</a><span>/</span></sc-if><span style="color:var(--ink-800);">{{ cat.name }}</span></div>
         <h1 style="margin:0;font-size:clamp(40px,6vw,80px);line-height:1;letter-spacing:-0.045em;font-weight:800;text-wrap:balance;">{{ cat.h1 }}</h1>
         <p style="margin:0;max-width:560px;font-size:clamp(17px,1.6vw,20px);line-height:1.5;color:var(--ink-600);text-wrap:pretty;">{{ cat.lead }}</p>
+        <sc-if value="{{ isCity }}" hint-placeholder-val="{{ false }}"><p style="margin:0;max-width:560px;font-size:16px;line-height:1.45;font-weight:600;color:var(--ink-800);">{{ cityStat }}</p></sc-if>
         <div style="display:flex;flex-direction:column;gap:10px;max-width:460px;">
           <a href="{{ catBotUrl }}" target="_blank" rel="noopener" data-tg="hero" style="display:flex;align-items:center;justify-content:center;gap:10px;min-height:62px;padding:0 16px;border-radius:999px;background:var(--blue-500);color:var(--white);font-weight:700;font-size:clamp(16px,4.5vw,18px);white-space:nowrap;box-shadow:0 12px 26px -12px rgba(0,87,255,.65);" style-hover="background:var(--blue-600);color:var(--white);"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 19.9c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.9 13.4l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.4 2.9c.9-.3 1.7.2 1.5 1.4z"></path></svg>{{ catUi.ctaMain }}</a>
           <p style="margin:0;font-size:13px;color:var(--ink-600);text-align:center;">{{ catUi.ctaNote }}</p>
@@ -391,6 +392,21 @@
       </div>
     </section>
 
+    <sc-if value="{{ isCity }}" hint-placeholder-val="{{ false }}">
+    <section data-screen-label="City price" style="max-width:1200px;margin:0 auto;padding-top:clamp(56px,8vw,104px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 64px;align-items:start;">
+      <h2 style="margin:0;font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-0.035em;font-weight:800;text-wrap:balance;">{{ cat.priceTitle }}</h2>
+      <div data-rv="1" style="display:flex;flex-direction:column;gap:14px;">
+        <div role="table" style="border-radius:20px;border:1px solid var(--ink-100);overflow:hidden;">
+          <div role="row" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--ink-50);font-size:14px;font-weight:700;color:var(--ink-1000);"><sc-for list="{{ cityUi.priceHead }}" as="c" hint-placeholder-count="2"><div role="columnheader" style="padding:14px clamp(12px,1.6vw,18px);">{{ c }}</div></sc-for></div>
+          <sc-for list="{{ cityPrices }}" as="r" hint-placeholder-count="3">
+            <div role="row" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--ink-100);font-size:17px;line-height:1.4;"><div role="rowheader" style="padding:14px clamp(12px,1.6vw,18px);color:var(--ink-800);">{{ r.name }}</div><div role="cell" style="padding:14px clamp(12px,1.6vw,18px);font-weight:700;color:var(--ink-1000);">{{ r.price }}</div></div>
+          </sc-for>
+        </div>
+        <p style="margin:0;font-size:14px;line-height:1.55;color:var(--ink-600);">{{ cityUi.priceNote }} <a href="{{ cityPriceHref }}" style="color:var(--blue-600);font-weight:600;">{{ cityUi.priceLink }} →</a></p>
+      </div>
+    </section>
+    </sc-if>
+
     <section data-screen-label="Category steps" style="max-width:1200px;margin:0 auto;padding-top:clamp(56px,8vw,104px);display:flex;flex-direction:column;gap:40px;">
       <h2 style="margin:0;font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-0.035em;font-weight:800;text-wrap:balance;">{{ catUi.stepsTitle }}</h2>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;">
@@ -406,6 +422,7 @@
       </div>
     </section>
 
+    <sc-if value="{{ isPlainCat }}" hint-placeholder-val="{{ true }}">
     <section data-screen-label="Category price" style="max-width:1200px;margin:0 auto;padding-top:clamp(56px,8vw,104px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 64px;align-items:start;">
       <h2 style="margin:0;font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-0.035em;font-weight:800;text-wrap:balance;">{{ cat.priceTitle }}</h2>
       <div data-rv="1" style="display:flex;flex-direction:column;gap:16px;font-size:18px;line-height:1.5;color:var(--ink-600);">
@@ -415,6 +432,7 @@
         </ul>
       </div>
     </section>
+    </sc-if>
 
     <section data-screen-label="Category tips" style="max-width:1200px;margin:0 auto;padding-top:clamp(56px,8vw,104px);display:flex;flex-direction:column;gap:40px;">
       <h2 style="margin:0;font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-0.035em;font-weight:800;text-wrap:balance;">{{ cat.tipsTitle }}</h2>
@@ -443,6 +461,17 @@
       </div>
     </section>
 
+    <sc-if value="{{ hasCityLinks }}" hint-placeholder-val="{{ false }}">
+    <section data-screen-label="City links" style="max-width:1200px;margin:0 auto;padding-top:clamp(56px,8vw,104px);display:flex;flex-direction:column;gap:24px;">
+      <h2 style="margin:0;font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-0.035em;font-weight:800;text-wrap:balance;">{{ cityLinksTitle }}</h2>
+      <div style="display:flex;flex-direction:column;">
+        <sc-for list="{{ cityLinks }}" as="a" hint-placeholder-count="2">
+          <a href="{{ a.href }}" data-rv="1" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-top:1px solid var(--ink-100);font-size:20px;font-weight:700;letter-spacing:-0.01em;color:var(--ink-1000);" style-hover="color:var(--blue-600);"><span>{{ a.text }}</span><span style="color:var(--blue-500);">→</span></a>
+        </sc-for>
+      </div>
+    </section>
+    </sc-if>
+
     <sc-if value="{{ hasCatPosts }}" hint-placeholder-val="{{ false }}">
     <section data-screen-label="Category articles" style="max-width:1200px;margin:0 auto;padding-top:clamp(56px,8vw,104px);display:flex;flex-direction:column;gap:24px;">
       <h2 style="margin:0;font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-0.035em;font-weight:800;text-wrap:balance;">{{ postUi.alsoRead }}</h2>
@@ -454,12 +483,12 @@
     </section>
     </sc-if>
 
-    <section data-screen-label="Category CTA" style="max-width:1200px;margin:0 auto;padding-top:clamp(56px,8vw,104px);">
+    <section data-screen-label="Category CTA" style="max-width:1200px;margin:0 auto;padding-top:clamp(56px,8vw,104px);padding-bottom:{{ ctaPadBottom }};">
       <div data-rv="1" style="border-radius:32px;background:var(--blue-600);color:var(--white);padding:clamp(28px,5vw,64px);display:flex;flex-direction:column;gap:24px;">
         <h2 style="margin:0;font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-0.035em;font-weight:800;text-wrap:balance;max-width:760px;">{{ catUi.ctaTitle }}</h2>
         <p style="margin:0;max-width:600px;font-size:18px;line-height:1.45;color:var(--blue-100);">{{ catUi.ctaText }}</p>
         <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;">
-            <a href="{{ catBotUrl }}" target="_blank" rel="noopener" data-tg="final" style="height:60px;padding:0 22px;display:flex;align-items:center;gap:10px;border-radius:999px;background:var(--white);color:var(--blue-600);font-weight:700;font-size:clamp(15px,4.4vw,17px);white-space:nowrap;" style-hover="background:var(--blue-50);color:var(--blue-700);"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 19.9c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.9 13.4l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.4 2.9c.9-.3 1.7.2 1.5 1.4z"></path></svg>{{ catUi.ctaMain }}</a>
+            <a href="{{ catBotUrl }}" target="_blank" rel="noopener" data-tg="final" style="box-sizing:border-box;max-width:100%;min-height:60px;padding:0 clamp(16px,4vw,22px);display:flex;align-items:center;gap:8px;border-radius:999px;background:var(--white);color:var(--blue-600);font-weight:700;font-size:clamp(14px,3.8vw,17px);" style-hover="background:var(--blue-50);color:var(--blue-700);"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 19.9c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.9 13.4l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.4 2.9c.9-.3 1.7.2 1.5 1.4z"></path></svg>{{ catUi.ctaMain }}</a>
             <a href="{{ appStoreUrl }}" target="_blank" style="display:flex;align-items:center;gap:12px;height:60px;padding:0 24px 0 20px;border-radius:999px;background:rgba(255,255,255,.14);color:var(--white);border:1px solid rgba(255,255,255,.35);" style-hover="background:rgba(255,255,255,.22);color:var(--white);">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"></path></svg>
               <span style="display:flex;flex-direction:column;align-items:flex-start;line-height:1.1;"><span style="font-size:11px;opacity:.7;">Загрузить в</span><span style="font-size:18px;font-weight:600;">App Store</span></span>
@@ -473,6 +502,7 @@
       </div>
     </section>
 
+    <sc-if value="{{ isPlainCat }}" hint-placeholder-val="{{ true }}">
     <section data-screen-label="Category related" style="max-width:1200px;margin:0 auto;padding:clamp(56px,8vw,104px) 0;display:flex;flex-direction:column;gap:32px;">
       <h2 style="margin:0;font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-0.035em;font-weight:800;text-wrap:balance;">{{ catUi.more }}</h2>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px;">
@@ -484,6 +514,7 @@
         </sc-for>
       </div>
     </section>
+    </sc-if>
     <div class="cat-sticky"><a href="{{ catBotUrl }}" target="_blank" rel="noopener" data-tg="sticky" style="display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 12px;border-radius:999px;background:var(--blue-500);color:var(--white);font-weight:700;font-size:clamp(15px,4.4vw,17px);white-space:nowrap;" style-hover="background:var(--blue-600);color:var(--white);"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 19.9c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.9 13.4l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.4 2.9c.9-.3 1.7.2 1.5 1.4z"></path></svg>{{ catUi.ctaMain }}</a></div>
   </main>
   </sc-if>
@@ -1435,6 +1466,326 @@ const CATS = /*CATS*/{
     }
   ]
 }/*END CATS*/;
+// Городские страницы профессий: только русские, в en/kk блок заменяется пустым при сборке
+const CITIES = /*CITIES*/{
+  "ui": {
+    "byCity": "По городам",
+    "more": "Смотри также",
+    "priceHead": [
+      "Услуга",
+      "Цена, ₸"
+    ],
+    "priceNote": "Ориентир по открытым прайсам на октябрь 2026. Точную цену назовёт исполнитель.",
+    "priceLink": "Как мы собирали цены",
+    "priceHref": "/blog/skolko-stoit-videograf-fotograf-smm"
+  },
+  "pages": [
+    {
+      "id": "mobilographers/almaty",
+      "cat": "mobilographers",
+      "city": "Алматы",
+      "img": "assets/p-mobilographer.webp",
+      "imgAlt": "Мобилограф снимает видео на телефон",
+      "name": "Алматы",
+      "metaTitle": "Мобилограф в Алматы — съёмка reels, цены | ChikChirik",
+      "metaDesc": "Найди мобилографа в Алматы для reels, stories и съёмки бизнеса. Цены — от 10 000 ₸ в час. Опиши задачу бесплатно и выбери исполнителя по портфолио.",
+      "h1": "Мобилограф в Алматы",
+      "lead": "Нужны reels для кафе, салона или магазина в Алматы? Опиши задачу в ChikChirik: что снять, где, когда и какой бюджет. Мобилографы сами пришлют отклики, а ты выберешь по портфолио. Публикация бесплатная.",
+      "stat": "В ChikChirik более 1 400 исполнителей из Алматы — это все креативные профессии вместе.",
+      "servicesTitle": "Что заказывают у мобилографа в Алматы",
+      "services": [
+        "Reels для кафе и ресторанов",
+        "Съёмка для салонов красоты и клиник",
+        "Обзоры товаров для магазинов и маркетплейсов",
+        "Видео с экспертом",
+        "Мероприятия и той в формате reels",
+        "Регулярный контент на месяц"
+      ],
+      "priceTitle": "Сколько стоит мобилограф в Алматы",
+      "prices": [
+        [
+          "Мобилограф, час или пакет reels",
+          "10 000 – 40 000"
+        ],
+        [
+          "Фотограф, час",
+          "15 000 – 50 000"
+        ],
+        [
+          "Предметная съёмка, час",
+          "12 000 – 35 000"
+        ]
+      ],
+      "tipsTitle": "Особенности съёмки в Алматы",
+      "tips": [
+        "Напиши район и адрес: по ним мобилограф оценит дорогу и время.",
+        "Съёмку в горах планируй с запасом: погода меняется быстро, а выезд может стоить отдельно.",
+        "Для кафе и торговых центров заранее получи разрешение на съёмку."
+      ],
+      "faq": [
+        {
+          "q": "Сколько стоит мобилограф в Алматы?",
+          "a": "По открытым прайсам — 10 000–40 000 ₸ в час, съёмка reels с простым монтажом — 15 000–35 000 ₸. Точную цену назовёт исполнитель."
+        },
+        {
+          "q": "Входит ли монтаж в цену?",
+          "a": "Не всегда. Уточни это в чате до съёмки вместе с числом правок."
+        },
+        {
+          "q": "Можно ли заказать съёмку на регулярной основе?",
+          "a": "Да. Укажи в задаче, сколько выездов и роликов нужно в месяц."
+        },
+        {
+          "q": "Сколько стоит опубликовать задачу?",
+          "a": "Бесплатно. Работу ты оплачиваешь исполнителю напрямую."
+        }
+      ],
+      "related": [],
+      "links": [
+        {
+          "text": "Фотограф в Алматы",
+          "href": "/photographers/almaty"
+        },
+        {
+          "text": "Мобилограф в Астане",
+          "href": "/mobilographers/astana"
+        },
+        {
+          "text": "Мобилографы по всему Казахстану",
+          "href": "/mobilographers"
+        }
+      ]
+    },
+    {
+      "id": "mobilographers/astana",
+      "cat": "mobilographers",
+      "city": "Астана",
+      "img": "assets/p-mobilographer.webp",
+      "imgAlt": "Мобилограф снимает видео на телефон",
+      "name": "Астана",
+      "metaTitle": "Мобилограф в Астане — съёмка reels, цены | ChikChirik",
+      "metaDesc": "Мобилограф в Астане для reels, мероприятий и контента бизнеса. Опубликуй задачу бесплатно, получи отклики с портфолио и договорись о цене напрямую.",
+      "h1": "Мобилограф в Астане",
+      "lead": "Ищешь мобилографа в Астане для бизнеса, мероприятия или личного блога? Напиши, что нужно снять, дату и бюджет. Исполнители откликнутся с примерами роликов, и ты договоришься с ними напрямую.",
+      "stat": "В ChikChirik более 650 исполнителей из Астаны — это все креативные профессии вместе.",
+      "servicesTitle": "Что заказывают у мобилографа в Астане",
+      "services": [
+        "Reels с форумов, выставок и корпоративов",
+        "Контент для ресторанов и кофеен",
+        "Видео с экспертом в офисе",
+        "Обзоры квартир и коммерческих помещений",
+        "Той и узату в формате reels",
+        "Stories в день мероприятия"
+      ],
+      "priceTitle": "Сколько стоит мобилограф в Астане",
+      "prices": [
+        [
+          "Мобилограф, час или пакет reels",
+          "10 000 – 40 000"
+        ],
+        [
+          "Фотограф, час",
+          "15 000 – 50 000"
+        ],
+        [
+          "Предметная съёмка, час",
+          "12 000 – 35 000"
+        ]
+      ],
+      "tipsTitle": "Особенности съёмки в Астане",
+      "tips": [
+        "Зимой закладывай съёмку в помещении: на морозе телефон быстро разряжается, а людям трудно долго быть в кадре.",
+        "Для форумов и бизнес-центров заранее узнай, нужна ли аккредитация или пропуск.",
+        "Если ролик нужен в день события, напиши об этом в задаче: срочный монтаж может стоить дороже."
+      ],
+      "faq": [
+        {
+          "q": "Сколько стоит мобилограф в Астане?",
+          "a": "Ориентир по рынку — 10 000–40 000 ₸ в час или за пакет reels. Цена зависит от числа роликов, монтажа и срочности."
+        },
+        {
+          "q": "Можно ли получить reels в день мероприятия?",
+          "a": "Да, если договориться заранее. Укажи срок в задаче."
+        },
+        {
+          "q": "Кого выбрать для форума: мобилографа или видеографа?",
+          "a": "Мобилографа — для быстрых роликов в соцсети, видеографа — для отчётного фильма и съёмки на камеру."
+        },
+        {
+          "q": "Что написать в задаче?",
+          "a": "Дату, адрес, сколько роликов нужно, для какой соцсети и бюджет."
+        }
+      ],
+      "related": [],
+      "links": [
+        {
+          "text": "Фотограф в Астане",
+          "href": "/photographers/astana"
+        },
+        {
+          "text": "Мобилограф в Алматы",
+          "href": "/mobilographers/almaty"
+        },
+        {
+          "text": "Мобилографы по всему Казахстану",
+          "href": "/mobilographers"
+        }
+      ]
+    },
+    {
+      "id": "photographers/almaty",
+      "cat": "photographers",
+      "city": "Алматы",
+      "img": "assets/p-photographer.webp",
+      "imgAlt": "Фотограф на съёмке для клиента",
+      "name": "Алматы",
+      "metaTitle": "Фотограф в Алматы — фотосессия и съёмка, цены | ChikChirik",
+      "metaDesc": "Фотограф в Алматы: портреты, предметная съёмка, свадьбы и мероприятия. Цены — от 15 000 ₸ в час. Опиши задачу бесплатно и выбери по портфолио.",
+      "h1": "Фотограф в Алматы",
+      "lead": "Нужен фотограф в Алматы на фотосессию, той или съёмку товаров? Опиши задачу, и фотографы сами пришлют отклики с портфолио. Сравни работы и условия и договорись напрямую.",
+      "stat": "В ChikChirik более 1 400 исполнителей из Алматы — это все креативные профессии вместе.",
+      "servicesTitle": "Что заказывают у фотографа в Алматы",
+      "services": [
+        "Фотосессии в студии и на природе",
+        "Предметная съёмка для сайта, Kaspi и маркетплейсов",
+        "Фуд-съёмка",
+        "Свадьбы и той",
+        "Деловые портреты",
+        "Лукбуки и съёмка одежды"
+      ],
+      "priceTitle": "Сколько стоит фотограф в Алматы",
+      "prices": [
+        [
+          "Фотограф, час",
+          "15 000 – 50 000"
+        ],
+        [
+          "Предметная съёмка, час",
+          "12 000 – 35 000"
+        ],
+        [
+          "Мобилограф, час или пакет reels",
+          "10 000 – 40 000"
+        ]
+      ],
+      "tipsTitle": "Особенности съёмки в Алматы",
+      "tips": [
+        "Студию бронируй заранее, особенно на вечер и выходные. Аренда обычно оплачивается отдельно.",
+        "Для съёмки в горах выбери запасную дату на случай непогоды.",
+        "Для предметной съёмки сразу напиши, сколько товаров и сколько кадров на каждый."
+      ],
+      "faq": [
+        {
+          "q": "Сколько стоит фотограф в Алматы?",
+          "a": "Портретная и рекламная съёмка — 15 000–50 000 ₸ в час, предметная — 12 000–35 000 ₸ в час, фуд-съёмка — 10 000–30 000 ₸."
+        },
+        {
+          "q": "Сколько стоит обработка?",
+          "a": "От 500 до 10 000 ₸ за фото, зависит от сложности ретуши."
+        },
+        {
+          "q": "Входит ли студия в цену?",
+          "a": "Обычно нет. Аренда — от 8 000 ₸ в час, уточни до съёмки."
+        },
+        {
+          "q": "Как найти фотографа на той?",
+          "a": "Напиши дату, место, число гостей и сколько часов съёмки нужно. Лучше делать это заранее: популярные даты занимают быстро."
+        }
+      ],
+      "related": [],
+      "links": [
+        {
+          "text": "Мобилограф в Алматы",
+          "href": "/mobilographers/almaty"
+        },
+        {
+          "text": "Фотограф в Астане",
+          "href": "/photographers/astana"
+        },
+        {
+          "text": "Фотографы по всему Казахстану",
+          "href": "/photographers"
+        }
+      ]
+    },
+    {
+      "id": "photographers/astana",
+      "cat": "photographers",
+      "city": "Астана",
+      "img": "assets/p-photographer.webp",
+      "imgAlt": "Фотограф на съёмке для клиента",
+      "name": "Астана",
+      "metaTitle": "Фотограф в Астане — фотосессия и съёмка, цены | ChikChirik",
+      "metaDesc": "Фотограф в Астане для фотосессии, корпоратива, тоя или предметной съёмки. Опубликуй задачу бесплатно и выбери исполнителя по портфолио.",
+      "h1": "Фотограф в Астане",
+      "lead": "Ищешь фотографа в Астане? Расскажи, что нужно снять, когда и какой у тебя бюджет. Фотографы, которые готовы взяться, откликнутся сами, а ты выберешь по работам.",
+      "stat": "В ChikChirik более 650 исполнителей из Астаны — это все креативные профессии вместе.",
+      "servicesTitle": "Что заказывают у фотографа в Астане",
+      "services": [
+        "Форумы, конференции и корпоративы",
+        "Деловые портреты для сайта и СМИ",
+        "Студийные и семейные фотосессии",
+        "Свадьбы и той",
+        "Предметная съёмка",
+        "Интерьеры и недвижимость"
+      ],
+      "priceTitle": "Сколько стоит фотограф в Астане",
+      "prices": [
+        [
+          "Фотограф, час",
+          "15 000 – 50 000"
+        ],
+        [
+          "Предметная съёмка, час",
+          "12 000 – 35 000"
+        ],
+        [
+          "Мобилограф, час или пакет reels",
+          "10 000 – 40 000"
+        ]
+      ],
+      "tipsTitle": "Особенности съёмки в Астане",
+      "tips": [
+        "Зимой удобнее снимать в студии. Для улицы выбери короткую съёмку и место, где можно согреться.",
+        "Для деловых мероприятий согласуй список обязательных кадров: спикеры, гости, партнёры, зал.",
+        "Если фото нужны для новостей в тот же день, напиши об этом сразу."
+      ],
+      "faq": [
+        {
+          "q": "Сколько стоит фотограф в Астане?",
+          "a": "Ориентир по рынку — 15 000–50 000 ₸ в час. На цену влияют жанр, число фото в обработке и сроки."
+        },
+        {
+          "q": "Можно ли получить фото в день мероприятия?",
+          "a": "Да, часть кадров можно договориться отдать сразу. Укажи это в задаче."
+        },
+        {
+          "q": "Можно ли использовать фото в рекламе?",
+          "a": "Права на использование обсуди с фотографом заранее и зафиксируй в чате."
+        },
+        {
+          "q": "Сколько стоит опубликовать задачу?",
+          "a": "Бесплатно. Работу ты оплачиваешь фотографу напрямую."
+        }
+      ],
+      "related": [],
+      "links": [
+        {
+          "text": "Мобилограф в Астане",
+          "href": "/mobilographers/astana"
+        },
+        {
+          "text": "Фотограф в Алматы",
+          "href": "/photographers/almaty"
+        },
+        {
+          "text": "Фотографы по всему Казахстану",
+          "href": "/photographers"
+        }
+      ]
+    }
+  ]
+}/*END CITIES*/;
 
 const POSTS = /*POSTS*/{
   "ui": {
@@ -3004,6 +3355,14 @@ const POSTS = /*POSTS*/{
             {
               "text": "Как составить ТЗ для видеографа",
               "href": "/blog/tz-dlya-videografa"
+            },
+            {
+              "text": "Мобилограф в Алматы",
+              "href": "/mobilographers/almaty"
+            },
+            {
+              "text": "Мобилограф в Астане",
+              "href": "/mobilographers/astana"
             }
           ]
         }
@@ -3289,6 +3648,14 @@ const POSTS = /*POSTS*/{
             {
               "text": "Сколько стоят креативные услуги в 2026",
               "href": "/blog/skolko-stoit-videograf-fotograf-smm"
+            },
+            {
+              "text": "Фотограф в Алматы",
+              "href": "/photographers/almaty"
+            },
+            {
+              "text": "Фотограф в Астане",
+              "href": "/photographers/astana"
             }
           ]
         }
@@ -3402,6 +3769,16 @@ const POSTS = /*POSTS*/{
             "Почасовые ставки видеооператоров на Profi.kz в Алматы — от 5 000 до 100 000 ₸ в час. Опытные видеографы обычно называют 15 000–50 000 ₸ за час съёмки. Студия может брать около 35 000 ₸ в час без монтажа, а агентская смена на 4–8 часов начинается от 139 200 ₸.",
             "В объявлениях Kaspi чаще встречаются пакеты: съёмка reels с простым монтажом — 15 000–35 000 ₸, рекламный ролик или мероприятие под ключ — от 30 000 до 450 000 ₸. Мобилографы на Profi.kz берут 10 000–40 000 ₸ в час.",
             "Важно уточнять, входит ли в цену монтаж: часто это отдельная строка."
+          ],
+          "links": [
+            {
+              "text": "Мобилограф в Алматы",
+              "href": "/mobilographers/almaty"
+            },
+            {
+              "text": "Мобилограф в Астане",
+              "href": "/mobilographers/astana"
+            }
           ]
         },
         {
@@ -3409,6 +3786,16 @@ const POSTS = /*POSTS*/{
           "ps": [
             "Портретная, рекламная и контент-съёмка в Алматы стоит 15 000–50 000 ₸ в час, предметная — 12 000–35 000 ₸ в час, фуд-съёмка — 10 000–30 000 ₸. Обработка считается отдельно: от 500 до 10 000 ₸ за фото в зависимости от сложности ретуши.",
             "Если нужна студия, её аренда — ещё от 8 000 ₸ в час."
+          ],
+          "links": [
+            {
+              "text": "Фотограф в Алматы",
+              "href": "/photographers/almaty"
+            },
+            {
+              "text": "Фотограф в Астане",
+              "href": "/photographers/astana"
+            }
           ]
         },
         {
@@ -3931,6 +4318,7 @@ const ROUTE = (() => {
   const id = path.slice(base.length).replace(/^\/+|\/+$/g, '');
   if (DOCS.some(d => d.id === id)) return { lang, base, page: 'docs', id };
   if (CATS.cats.some(c => c.id === id)) return { lang, base, page: 'cat', id };
+  if (CITIES.pages.some(c => c.id === id)) return { lang, base, page: 'cat', id };
   if (id === 'blog') return { lang, base, page: 'blog', id };
   if (POSTS.posts.some(p => 'blog/' + p.slug === id)) return { lang, base, page: 'post', id };
   return { lang, base, page: 'home', id: '' };
@@ -4057,7 +4445,12 @@ class Component extends DCLogic {
     const p = this.props;
     const { page, doc, faqOpen } = this.state;
     const base = ROUTE.base, homeUrl = base + '/';
-    const cat = CATS.cats.find(c => c.id === this.state.cat) || CATS.cats[0];
+    const city = CITIES.pages.find(c => c.id === this.state.cat);
+    const cat = city || CATS.cats.find(c => c.id === this.state.cat) || CATS.cats[0];
+    const parent = city ? CATS.cats.find(c => c.id === city.cat) : null;
+    const botUrl = 'https://t.me/Chikchirik_bird_bot?startapp=ref_site_' + cat.id.replace(/[-\/]/g, '_');
+    const langId = city ? city.cat : ROUTE.id;
+    const cityLinks = city ? city.links : CITIES.pages.filter(c => c.cat === cat.id).map(c => ({ text: c.h1, href: '/' + c.id }));
     const post = POSTS.posts.find(p => 'blog/' + p.slug === ROUTE.id) || POSTS.posts[0];
     const sized = img => ({ img480: img.replace('.webp', '-480.webp'), img640: img.replace('.webp', '-640.webp') });
     const current = DOCS.find(d => d.id === doc) || DOCS[0];
@@ -4076,8 +4469,8 @@ class Component extends DCLogic {
     return {
       navLang: this.state.w >= 480,
       ruHref: '/' + ROUTE.id,
-      kzHref: '/kz/' + ROUTE.id,
-      enHref: '/en/' + ROUTE.id,
+      kzHref: '/kz/' + langId,
+      enHref: '/en/' + langId,
       ruBg: lang === 'ru' ? 'var(--white)' : 'transparent',
       enBg: lang === 'en' ? 'var(--white)' : 'transparent',
       ruColor: lang === 'ru' ? 'var(--ink-1000)' : 'var(--ink-400)',
@@ -4113,12 +4506,20 @@ class Component extends DCLogic {
       postFaq: (post.faq || []).map((f, i) => ({ ...f, display: faqOpen === i ? 'block' : 'none', sign: faqOpen === i ? '−' : '+', toggle: () => this.setState({ faqOpen: faqOpen === i ? -1 : i }) })),
       postCats: (post.cats || []).map(id => CATS.cats.find(c => c.id === id)).filter(Boolean).map(c => ({ name: c.name, href: base + '/' + c.id })),
       catPosts: POSTS.posts.filter(a => (a.cats || []).includes(cat.id)).map(a => ({ title: a.title, href: base + '/blog/' + a.slug })),
-      hasCatPosts: POSTS.posts.some(a => (a.cats || []).includes(cat.id)),
+      hasCatPosts: !city && POSTS.posts.some(a => (a.cats || []).includes(cat.id)),
       homeUrl,
       catUi: CATS.ui,
       cat: { ...cat, img480: cat.img.replace('.webp', '-480.webp'), img640: cat.img.replace('.webp', '-640.webp') },
-      catBotUrl: 'https://t.me/Chikchirik_bird_bot?startapp=ref_site_' + cat.id.replace(/-/g, '_'),
-      catServices: (cat.services || []).map(text => ({ text, href: 'https://t.me/Chikchirik_bird_bot?startapp=ref_site_' + cat.id.replace(/-/g, '_') })),
+      catBotUrl: botUrl,
+      isCity: !!city, isPlainCat: !city,
+      parentName: parent ? parent.name : '', parentHref: parent ? base + '/' + parent.id : '',
+      cityStat: city ? city.stat : '', cityUi: CITIES.ui,
+      cityPrices: city ? city.prices.map(r => ({ name: r[0], price: r[1] })) : [],
+      cityPriceHref: base + (CITIES.ui.priceHref || ''),
+      hasCityLinks: cityLinks.length > 0, cityLinks: cityLinks.map(l => ({ text: l.text, href: base + l.href })),
+      cityLinksTitle: city ? CITIES.ui.more : CITIES.ui.byCity,
+      ctaPadBottom: city ? 'clamp(56px,8vw,104px)' : '0',
+      catServices: (cat.services || []).map(text => ({ text, href: botUrl })),
       catTips: cat.tips.map((text, i) => ({ n: '0' + (i + 1), text })),
       catFaq: cat.faq.map((f, i) => ({ ...f, display: faqOpen === i ? 'block' : 'none', sign: faqOpen === i ? '−' : '+', toggle: () => this.setState({ faqOpen: faqOpen === i ? -1 : i }) })),
       catLinks: CATS.cats.map(c => ({ name: c.name, href: base + '/' + c.id })),
