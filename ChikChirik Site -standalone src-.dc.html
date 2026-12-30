@@ -172,7 +172,7 @@
     <section data-screen-label="Stats" style="padding:clamp(56px,8vw,104px) 16px;">
       <div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:40px;">
         <h2 style="margin:0;font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-0.035em;font-weight:800;max-width:720px;text-wrap:balance;">Здесь уже работают</h2>
-        <p style="margin:-24px 0 0;font-size:15px;line-height:1.4;color:var(--ink-600);">Данные приложения на октябрь 2026</p>
+        <p style="margin:-24px 0 0;font-size:15px;line-height:1.4;color:var(--ink-600);">Данные приложения на декабрь 2026</p>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));border-top:1px solid var(--ink-100);">
           <sc-for list="{{ stats }}" as="s" hint-placeholder-count="4">
             <div data-rv="1" style="padding:28px 24px 8px 0;display:flex;flex-direction:column;gap:12px;border-bottom:1px solid var(--ink-100);">
@@ -5391,7 +5391,7 @@ const POSTS = /*POSTS*/{
         {
           "h": "ChikChirik",
           "ps": [
-            "Приложение только для креативных задач: видеографы, мобилографы, режиссёры монтажа, фотографы, дизайнеры, моушн-дизайнеры, SMM, AI-креаторы, UGC-креаторы и дрон-операторы по всему Казахстану. Публикуешь задачу — исполнители с портфолио откликаются сами, детали обсуждаете в чате. По данным приложения на октябрь 2026: 2 149 специалистов, 636 опубликованных проектов, в среднем 17 откликов на активный проект. Для заказчика — бесплатно; исполнитель платит только за открытие номера телефона, комиссии с гонорара нет.",
+            "Приложение только для креативных задач: видеографы, мобилографы, режиссёры монтажа, фотографы, дизайнеры, моушн-дизайнеры, SMM, AI-креаторы, UGC-креаторы и дрон-операторы по всему Казахстану. Публикуешь задачу — исполнители с портфолио откликаются сами, детали обсуждаете в чате. По данным приложения на декабрь 2026: 2 721 специалист, 860 опубликованных проектов. В октябре активный проект получал в среднем 17 откликов. Для заказчика — бесплатно; исполнитель платит только за открытие номера телефона, комиссии с гонорара нет.",
             "Слабые места тоже есть: оплата идёт напрямую исполнителю, безопасной сделки нет; сервис молодой, поэтому отзывов пока немного. Подходит для съёмки, дизайна и контента, когда хочется сравнить несколько исполнителей по работам."
           ]
         },
@@ -5487,7 +5487,7 @@ const POSTS = /*POSTS*/{
           "a": "Разместить задачу в ChikChirik, на Naimi.kz, Profi.kz и Freelance.kz можно бесплатно, искать по объявлениям Kaspi и OLX — тоже. Стоимость самой работы зависит от задачи: ориентиры собраны в нашей статье о ценах на креативные услуги."
         }
       ],
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     {
       "slug": "tz-dlya-videografa",
@@ -5863,10 +5863,10 @@ class Component extends DCLogic {
       docTabs: DOCS.map(d => ({ title: d.title, href: base + '/' + d.id, bg: page === 'docs' && d.id === doc ? 'var(--white)' : 'transparent', color: page === 'docs' && d.id === doc ? 'var(--blue-700)' : 'var(--ink-800)' })),
       doc: { ...current, sections: current.sections.map(s => ({ h: s.h, ps: s.ps || [s.p] })) },
       stats: [
-        { value: 5040, display: '5 040', suffix: '', label: 'пользователей в приложении' },
-        { value: 2149, display: '2 149', suffix: '', label: 'креативных специалистов готовы к заказам' },
-        { value: 636, display: '636', suffix: '', label: 'проектов уже опубликовано' },
-        { value: 17, display: '17', suffix: '', label: 'откликов в среднем получает активный проект' }
+        { value: 6483, display: '6 483', suffix: '', label: 'пользователя в приложении' },
+        { value: 2721, display: '2 721', suffix: '', label: 'креативный специалист готов к заказам' },
+        { value: 860, display: '860', suffix: '', label: 'проектов уже опубликовано' },
+        { value: 17, display: '17', suffix: '', label: 'откликов в среднем получал активный проект в октябре' }
       ],
       categories: (() => [
         { img: (window.__resources && window.__resources.p_photographer) || 'assets/p-photographer.webp', title: 'Фотографы', sub: 'Предметка, портреты, события', href: base + '/photographers' },
