@@ -158,6 +158,7 @@ function leftoverRussian(html) {
   const rest = (html.slice(0, a) + html.slice(b))
     .replace(/data-props="[^"]*"/, '')
     .replace(/Русский|Қазақша/g, '')
+    .replace(/"headline": "[^"]*"(?=, "datePublished": "[^"]*", "inLanguage": "kk")/g, '') // казахские заголовки СМИ не переводим
     .replace(/(^|[^:])\/\/[^\n]*/g, '$1'); // комментарии в коде
   return [...new Set((rest.match(/[А-Яа-яЁё][А-Яа-яЁё\s,.«»—-]*/g) || []).map((t) => t.trim()).filter(Boolean))];
 }
