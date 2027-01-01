@@ -198,9 +198,15 @@ function hideTemplate(html) {
   const a = html.indexOf(open), b = html.lastIndexOf(close);
   if (a === -1 || b < a) return html;
   const tpl = html.slice(a + open.length, b).replace(/<\/script/gi, '<\\/script');
+  // Googlebot читает текст <script> и принимал href="{{ homeUrl }}" за ссылки (404 в Search Console),
+  // поэтому атрибуты с заготовками прячем под data-tpl-*, а шаблон разбираем в отдельном документе:
+  // в DOM страницы такие ссылки не попадают. Рантайм читает шаблон через x-dc.innerHTML.
+  const hidden = tpl.replace(/(\s)(href|src)="([^"]*\{\{)/g, '$1data-tpl-$2="$3');
   const restore = '<script>(function(){var t=document.getElementById("dc-tpl"),d=document.querySelector("x-dc");'
-    + 'if(t&&d)d.innerHTML=t.textContent.replace(/<\\\\\\/script/gi,"<\\/script")})()</script>';
-  return html.slice(0, a) + `${open}${close}\n<script type="text/x-dc-template" id="dc-tpl">${tpl}</script>\n${restore}` + html.slice(b + close.length);
+    + 'if(!t||!d)return;var h=t.textContent.replace(/<\\\\\\/script/gi,"<\\/script").replace(/(\\s)data-tpl-(href|src)="/g,\'$1$2="\');'
+    + 'var x=document.implementation.createHTMLDocument("").createElement("x-dc");x.innerHTML=h;'
+    + 'Object.defineProperty(d,"innerHTML",{get:function(){return x.innerHTML}})})()</script>';
+  return html.slice(0, a) + `${open}${close}\n<script type="text/x-dc-template" id="dc-tpl">${hidden}</script>\n${restore}` + html.slice(b + close.length);
 }
 
 // --- 3. <head> для конкретной страницы ---
