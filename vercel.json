@@ -115,7 +115,7 @@
       "permanent": true
     },
     {
-      "source": "/:id(videographers|mobilographers|video-editors|drone-operators|photographers|motion-designers|designers|ai-creators|smm|ugc-creators)/:city(almaty|astana)/",
+      "source": "/:id(videographers|mobilographers|video-editors|drone-operators|photographers|motion-designers|designers|ai-creators|smm|ugc-creators)/:city(almaty|astana|shymkent)/",
       "destination": "/:id/:city",
       "permanent": true
     },
@@ -163,7 +163,7 @@
       "destination": "/:lang/:id/index.html"
     },
     {
-      "source": "/:id(videographers|mobilographers|video-editors|drone-operators|photographers|motion-designers|designers|ai-creators|smm|ugc-creators)/:city(almaty|astana)",
+      "source": "/:id(videographers|mobilographers|video-editors|drone-operators|photographers|motion-designers|designers|ai-creators|smm|ugc-creators)/:city(almaty|astana|shymkent)",
       "destination": "/:id/:city/index.html"
     },
     {
