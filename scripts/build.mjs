@@ -176,6 +176,13 @@ function trimData(html, route) {
     cats.cats = cats.cats.map((c) => ({ id: c.id, name: c.name, img: c.img, tips: [], faq: [], related: [] }));
     html = html.slice(0, a) + CATS_START + JSON.stringify(cats) + CATS_END + html.slice(b);
   }
+  // Карточки исполнителей (pros) нужны только на странице своей профессии
+  if (route.type === 'cat') {
+    [a, b] = block(html, CATS_START, CATS_END);
+    const cats = JSON.parse(html.slice(a + CATS_START.length, b - CATS_END.length));
+    for (const c of cats.cats) if (c.id !== route.id) delete c.pros;
+    html = html.slice(0, a) + CATS_START + JSON.stringify(cats) + CATS_END + html.slice(b);
+  }
   // Города: на городской странице — её данные, на странице профессии — только ссылки, на остальных ничего
   [a, b] = block(html, CITIES_START, CITIES_END);
   const cities = JSON.parse(html.slice(a + CITIES_START.length, b - CITIES_END.length));

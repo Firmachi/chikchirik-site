@@ -59,6 +59,28 @@
     .press-logo{display:block;filter:grayscale(1);opacity:.55;transition:filter .2s ease,opacity .2s ease}
     .press a:hover .press-logo,.press a:focus-visible .press-logo{filter:none;opacity:1}
     @media (max-width:899px){.cat-sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid var(--ink-100);transform:translateY(110%);transition:transform .25s ease}.cat-sticky.on{transform:none}main[data-screen-label="Category"]{padding-bottom:84px!important}}
+    .ph-s{max-width:1200px;margin:0 auto;padding-top:clamp(40px,6vw,80px)}
+    .ph-s h2{margin:0;font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-.035em;font-weight:800;text-wrap:balance}
+    .ph-sub{margin:14px 0 0;font-size:17px;line-height:1.45;color:var(--ink-600);max-width:70ch}
+    .ph-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 16px;margin-top:32px}
+    .phc{display:flex;flex-direction:column;min-width:0}
+    .phc-m{display:grid;grid-template-columns:1fr 1fr;gap:4px;border-radius:20px;overflow:hidden}
+    .phc-m img{display:block;width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;background:var(--ink-100)}
+    .phc-m .phc-b{grid-column:1/-1;aspect-ratio:1/1}
+    .phc-t{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-top:14px}
+    .phc-t h3{margin:0;font-size:21px;line-height:1.2;font-weight:700;letter-spacing:-.02em}
+    .phc-t>span{font-size:15px;color:var(--ink-600)}
+    .phc-g{margin:4px 0 0;font-size:15px;line-height:1.4;color:var(--ink-600)}
+    .phc-p{margin:auto 0 0;padding-top:10px;font-size:19px;font-weight:700;letter-spacing:-.01em}
+    .phc-p small{font-size:15px;font-weight:400;color:var(--ink-600)}
+    .phc-a{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:12px;border-radius:999px;background:var(--blue-100);color:var(--blue-700);font-size:16px;font-weight:600;text-decoration:none;transition:background .14s}
+    .phc-a:hover{color:var(--blue-700);background:var(--blue-200)}
+    .phc-a:focus-visible,.ph-n a:focus-visible{outline:3px solid var(--blue-500);outline-offset:3px}
+    .ph-n{margin:32px 0 0;font-size:17px;line-height:1.5;color:var(--ink-800)}
+    .ph-n a{color:var(--blue-600);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:1000px){.ph-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:640px){.ph-g{display:flex;gap:12px;margin:24px -16px 0;padding:0 16px 4px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:16px;scrollbar-width:none}.ph-g::-webkit-scrollbar{display:none}.phc{flex:0 0 76%;scroll-snap-align:start}.ph-n{margin-top:24px}}
+    @media(max-width:640px){main:has(.ph-s) .cat-app{display:none!important}}
   </style>
 </helmet>
 
@@ -358,8 +380,8 @@
         <div style="display:flex;flex-direction:column;gap:10px;max-width:460px;">
           <a href="{{ catBotUrl }}" target="_blank" rel="noopener" data-tg="hero" style="display:flex;align-items:center;justify-content:center;gap:10px;min-height:62px;padding:0 16px;border-radius:999px;background:var(--blue-500);color:var(--white);font-weight:700;font-size:clamp(16px,4.5vw,18px);white-space:nowrap;box-shadow:0 12px 26px -12px rgba(0,87,255,.65);" style-hover="background:var(--blue-600);color:var(--white);"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 19.9c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.9 13.4l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.4 2.9c.9-.3 1.7.2 1.5 1.4z"></path></svg>{{ catUi.ctaMain }}</a>
           <p style="margin:0;font-size:13px;color:var(--ink-600);text-align:center;">{{ catUi.ctaNote }}</p>
-          <p style="margin:6px 0 0;font-size:13px;color:var(--ink-400);text-align:center;">{{ catUi.orApp }}</p>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+          <p class="cat-app" style="margin:6px 0 0;font-size:13px;color:var(--ink-400);text-align:center;">{{ catUi.orApp }}</p>
+          <div class="cat-app" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
             <a href="{{ appStoreUrl }}" target="_blank" style="display:flex;align-items:center;justify-content:center;gap:10px;height:54px;border-radius:16px;background:var(--ink-1000);color:var(--white);" style-hover="background:var(--ink-800);color:var(--white);">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"></path></svg>
               <span style="display:flex;flex-direction:column;align-items:flex-start;line-height:1.1;"><span style="font-size:11px;opacity:.75;">Загрузить в</span><span style="font-size:16px;font-weight:600;">App Store</span></span>
@@ -369,15 +391,34 @@
               <span style="display:flex;flex-direction:column;align-items:flex-start;line-height:1.1;"><span style="font-size:11px;opacity:.75;">Доступно в</span><span style="font-size:16px;font-weight:600;">Google Play</span></span>
             </a>
           </div>
-          <div style="display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:6px;font-size:14px;color:var(--ink-800);">
+          <div class="cat-app" style="display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:6px;font-size:14px;color:var(--ink-800);">
             <sc-for list="{{ catUi.checks }}" as="c" hint-placeholder-count="3"><span style="display:flex;align-items:center;gap:6px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E9E52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>{{ c }}</span></sc-for>
           </div>
         </div>
       </div>
-      <div style="border-radius:28px;overflow:hidden;aspect-ratio:4/5;max-height:600px;background:var(--ink-50);">
+      <div class="cat-app" style="border-radius:28px;overflow:hidden;aspect-ratio:4/5;max-height:600px;background:var(--ink-50);">
         <img loading="lazy" decoding="async" src="{{ cat.img }}" srcset="{{ cat.img480 }} 480w, {{ cat.img640 }} 640w, {{ cat.img }} 800w" sizes="(max-width: 900px) 92vw, 560px" alt="{{ cat.imgAlt }}" style="width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block;">
       </div>
     </section>
+
+    <sc-if value="{{ hasPros }}" hint-placeholder-val="{{ false }}">
+    <section class="ph-s" data-screen-label="Category pros">
+      <h2>{{ pros.title }}</h2>
+      <p class="ph-sub">{{ pros.sub }}</p>
+      <div class="ph-g">
+        <sc-for list="{{ pros.items }}" as="p" hint-placeholder-count="8">
+          <article class="phc">
+            <div class="phc-m"><img class="phc-b" loading="lazy" decoding="async" width="640" height="640" src="{{ p.img1 }}" alt="{{ p.alt1 }}"><img loading="lazy" decoding="async" width="480" height="360" src="{{ p.img2 }}" alt="{{ p.alt2 }}"><img loading="lazy" decoding="async" width="480" height="360" src="{{ p.img3 }}" alt="{{ p.alt3 }}"></div>
+            <div class="phc-t"><h3>{{ p.name }}</h3><span>{{ p.city }}</span></div>
+            <p class="phc-g">{{ p.genre }}<br>{{ p.exp }}</p>
+            <p class="phc-p"><small>{{ pros.from }}</small> {{ p.price }}</p>
+            <a class="phc-a" href="{{ p.href }}" target="_blank" rel="noopener" data-tg="profile" aria-label="{{ p.label }}">{{ pros.btn }}</a>
+          </article>
+        </sc-for>
+      </div>
+      <p class="ph-n">{{ pros.moreQ }} <a href="{{ catBotUrl }}" target="_blank" rel="noopener" data-tg="pros">{{ pros.moreLink }}</a>{{ pros.moreA }}</p>
+    </section>
+    </sc-if>
 
     <section data-screen-label="Category services" style="max-width:1200px;margin:0 auto;padding-top:clamp(56px,8vw,104px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 64px;align-items:start;">
       <h2 style="margin:0;font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-0.035em;font-weight:800;text-wrap:balance;">{{ cat.servicesTitle }}</h2>
@@ -1026,7 +1067,138 @@ const CATS = /*CATS*/{
       "metaTitle": "Фотограф в Казахстане — фотосессия и съёмка | ChikChirik",
       "metaDesc": "Нужен фотограф? Фотосессии, предметная съёмка, мероприятия, бизнес-портреты. Опиши задачу в ChikChirik — фотографы по всему Казахстану пришлют отклики.",
       "h1": "Фотограф в Казахстане",
-      "lead": "Нужен фотограф на фотосессию, мероприятие или съёмку товаров? Опиши задачу в ChikChirik — профессиональные и частные фотографы по всему Казахстану сами пришлют отклики с портфолио. Выбирай по работам и договаривайся в чате.",
+      "lead": "Смотри работы и цены фотографов из Алматы, Астаны и других городов. Выбирай своего и договаривайся в чате.",
+      "pros": {
+        "title": "Фотографы с ценами и работами",
+        "sub": "Цена указана «от». Точную фотограф назовёт, когда узнает детали съёмки.",
+        "from": "от",
+        "btn": "Смотреть профиль",
+        "moreQ": "Не нашёл своего?",
+        "moreLink": "Расскажи о съёмке",
+        "moreA": ", и фотографы напишут сами.",
+        "items": [
+          {
+            "name": "Илья",
+            "city": "Алматы",
+            "genre": "Товары, интерьеры, бизнес",
+            "exp": "Опыт 10 лет",
+            "price": "25 000 ₸ / час",
+            "href": "https://t.me/Chikchirik_bird_bot?startapp=6h8xkKY4",
+            "img1": "assets/ph/ilya-1.webp",
+            "img2": "assets/ph/ilya-2.webp",
+            "img3": "assets/ph/ilya-3.webp",
+            "alt1": "Фотограф Илья: часы, предметная съёмка",
+            "alt2": "Фотограф Илья: интерьер гостиной",
+            "alt3": "Фотограф Илья: бизнес-портрет в офисе",
+            "label": "Смотреть профиль: Илья, фотограф"
+          },
+          {
+            "name": "Надежда",
+            "city": "Алматы",
+            "genre": "Репортаж и мероприятия",
+            "exp": "Опыт 5 лет",
+            "price": "20 000 ₸ / час",
+            "href": "https://t.me/Chikchirik_bird_bot?startapp=1mCdu7Fh",
+            "img1": "assets/ph/nadezhda-1.webp",
+            "img2": "assets/ph/nadezhda-2.webp",
+            "img3": "assets/ph/nadezhda-3.webp",
+            "alt1": "Фотограф Надежда: комедийный фестиваль",
+            "alt2": "Фотограф Надежда: ведущий на презентации",
+            "alt3": "Фотограф Надежда: танцы на фестивале",
+            "label": "Смотреть профиль: Надежда, фотограф"
+          },
+          {
+            "name": "Чингиз",
+            "city": "Астана",
+            "genre": "Люди, события, товары",
+            "exp": "Опыт 15 лет",
+            "price": "30 000 ₸ / портрет",
+            "href": "https://t.me/Chikchirik_bird_bot?startapp=ph5F5wsT",
+            "img1": "assets/ph/chingiz-1.webp",
+            "img2": "assets/ph/chingiz-2.webp",
+            "img3": "assets/ph/chingiz-3.webp",
+            "alt1": "Фотограф Чингиз: чёрно-белый портрет",
+            "alt2": "Фотограф Чингиз: портрет с ярким макияжем",
+            "alt3": "Фотограф Чингиз: две модели, творческая съёмка",
+            "label": "Смотреть профиль: Чингиз, фотограф"
+          },
+          {
+            "name": "Ердаулет",
+            "city": "Алматы",
+            "genre": "Свадьбы и портреты",
+            "exp": "Опыт 8 лет",
+            "price": "50 000 ₸ / час",
+            "href": "https://t.me/Chikchirik_bird_bot?startapp=RgzK5vNJ",
+            "img1": "assets/ph/erdaulet-1.webp",
+            "img2": "assets/ph/erdaulet-2.webp",
+            "img3": "assets/ph/erdaulet-3.webp",
+            "alt1": "Фотограф Ердаулет: жених и невеста",
+            "alt2": "Фотограф Ердаулет: свадебная прогулка у пруда",
+            "alt3": "Фотограф Ердаулет: чёрно-белый портрет невесты",
+            "label": "Смотреть профиль: Ердаулет, фотограф"
+          },
+          {
+            "name": "Айболат",
+            "city": "Астана",
+            "genre": "Свадьбы, love story",
+            "exp": "Опыт 6 лет",
+            "price": "30 000 ₸ / портрет",
+            "href": "https://t.me/Chikchirik_bird_bot?startapp=IYjpfvj2",
+            "img1": "assets/ph/aibolat-1.webp",
+            "img2": "assets/ph/aibolat-2.webp",
+            "img3": "assets/ph/aibolat-3.webp",
+            "alt1": "Фотограф Айболат: love story у моря",
+            "alt2": "Фотограф Айболат: свадебная съёмка в студии",
+            "alt3": "Фотограф Айболат: свадебная прогулка в саду",
+            "label": "Смотреть профиль: Айболат, фотограф"
+          },
+          {
+            "name": "Никита",
+            "city": "Алматы",
+            "genre": "Репортаж, творческие съёмки",
+            "exp": "Опыт 4 года",
+            "price": "20 000 ₸ / час",
+            "href": "https://t.me/Chikchirik_bird_bot?startapp=DcKNYrYn",
+            "img1": "assets/ph/nikita-1.webp",
+            "img2": "assets/ph/nikita-2.webp",
+            "img3": "assets/ph/nikita-3.webp",
+            "alt1": "Фотограф Никита: артист на фестивале",
+            "alt2": "Фотограф Никита: пара в танце, съёмка в студии",
+            "alt3": "Фотограф Никита: творческая съёмка среди книг",
+            "label": "Смотреть профиль: Никита, фотограф"
+          },
+          {
+            "name": "Ержан",
+            "city": "Астана",
+            "genre": "Мероприятия",
+            "exp": "Опыт 10+ лет",
+            "price": "10 000 ₸ / час",
+            "href": "https://t.me/Chikchirik_bird_bot?startapp=6UMu4jax",
+            "img1": "assets/ph/erzhan-1.webp",
+            "img2": "assets/ph/erzhan-2.webp",
+            "img3": "assets/ph/erzhan-3.webp",
+            "alt1": "Фотограф Ержан: спикер на хакатоне",
+            "alt2": "Фотограф Ержан: зал мероприятия",
+            "alt3": "Фотограф Ержан: участники в зале",
+            "label": "Смотреть профиль: Ержан, фотограф"
+          },
+          {
+            "name": "Abilgazy",
+            "city": "Алматы",
+            "genre": "Портреты",
+            "exp": "Опыт 3 года",
+            "price": "30 000 ₸ / портрет",
+            "href": "https://t.me/Chikchirik_bird_bot?startapp=xJXhzElS",
+            "img1": "assets/ph/abilgazy-1.webp",
+            "img2": "assets/ph/abilgazy-2.webp",
+            "img3": "assets/ph/abilgazy-3.webp",
+            "alt1": "Фотограф Abilgazy: студийный портрет",
+            "alt2": "Фотограф Abilgazy: портрет на природе",
+            "alt3": "Фотограф Abilgazy: портрет в кожаной куртке",
+            "label": "Смотреть профиль: Abilgazy, фотограф"
+          }
+        ]
+      },
       "servicesTitle": "Что можно заказать у фотографа",
       "services": [
         "Фотосессии: портретные, семейные, love story — в студии и на выезде",
@@ -6121,6 +6293,8 @@ class Component extends DCLogic {
       catUi: CATS.ui,
       cat: { ...cat, img480: cat.img.replace('.webp', '-480.webp'), img640: cat.img.replace('.webp', '-640.webp') },
       catBotUrl: botUrl,
+      hasPros: !!cat.pros,
+      pros: cat.pros || { items: [] },
       isCity: !!city, isPlainCat: !city,
       parentName: parent ? parent.name : '', parentHref: parent ? base + '/' + parent.id : '',
       cityStat: city ? city.stat : '', cityUi: city && city.priceNote ? { ...CITIES.ui, priceNote: city.priceNote } : CITIES.ui,
